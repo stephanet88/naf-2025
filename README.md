@@ -21,7 +21,7 @@ naf.find((c) => c.id === "56.10C").naf2025; // ["56.11J", "56.12Y"]
 - **216 anciens codes se divisent.** Ne choisissez pas au hasard : l'Insee donne le nouveau code de chaque entreprise. Les fichiers stock Sirene du 1er janvier 2027 sont les derniers à contenir les deux codes. Gardez-en une copie.
 - **La dernière lettre suffit pour reconnaître la liste.** De A à F, ou Z : NAF rév. 2. De G à L, ou Y : NAF 2025.
 - Les périodes passées et les entreprises en sommeil gardent leur ancien code. Les deux listes vont donc cohabiter.
-- Les champs provisoires `activitePrincipaleNAF25UniteLegale`, `activitePrincipaleNAF25Etablissement` et `activite_principale_naf25` disparaissent.
+- Les champs provisoires `activitePrincipaleNAF25UniteLegale`, `activitePrincipaleNAF25Etablissement` et `activite_principale_naf25` disparaissent. Dans les fichiers stock, c'est la dernière colonne : un import avec une liste fixe de colonnes s'arrête (`missing data for column` dans PostgreSQL). Le fichier du 1er janvier la contient encore, celui du 5 ou 6 janvier non.
 
 Trouver ce qui dépend des anciens codes dans un dépôt Git :
 
