@@ -1,0 +1,5637 @@
+[
+ {
+  "id": "01.11Z",
+  "label": "Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses",
+  "naf2025": [
+   "01.11Y"
+  ]
+ },
+ {
+  "id": "01.12Z",
+  "label": "Culture du riz",
+  "naf2025": [
+   "01.12Y"
+  ]
+ },
+ {
+  "id": "01.13Z",
+  "label": "Culture de légumes, de melons, de racines et de tubercules",
+  "naf2025": [
+   "01.13Y"
+  ]
+ },
+ {
+  "id": "01.14Z",
+  "label": "Culture de la canne à sucre",
+  "naf2025": [
+   "01.14Y"
+  ]
+ },
+ {
+  "id": "01.15Z",
+  "label": "Culture du tabac",
+  "naf2025": [
+   "01.15Y"
+  ]
+ },
+ {
+  "id": "01.16Z",
+  "label": "Culture de plantes à fibres",
+  "naf2025": [
+   "01.16Y"
+  ]
+ },
+ {
+  "id": "01.19Z",
+  "label": "Autres cultures non permanentes",
+  "naf2025": [
+   "01.13Y",
+   "01.19Y"
+  ]
+ },
+ {
+  "id": "01.21Z",
+  "label": "Culture de la vigne",
+  "naf2025": [
+   "01.21Y"
+  ]
+ },
+ {
+  "id": "01.22Z",
+  "label": "Culture de fruits tropicaux et subtropicaux",
+  "naf2025": [
+   "01.22Y"
+  ]
+ },
+ {
+  "id": "01.23Z",
+  "label": "Culture d'agrumes",
+  "naf2025": [
+   "01.23Y"
+  ]
+ },
+ {
+  "id": "01.24Z",
+  "label": "Culture de fruits à pépins et à noyau",
+  "naf2025": [
+   "01.24Y"
+  ]
+ },
+ {
+  "id": "01.25Z",
+  "label": "Culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque",
+  "naf2025": [
+   "01.25Y"
+  ]
+ },
+ {
+  "id": "01.26Z",
+  "label": "Culture de fruits oléagineux",
+  "naf2025": [
+   "01.26Y"
+  ]
+ },
+ {
+  "id": "01.27Z",
+  "label": "Culture de plantes à boissons",
+  "naf2025": [
+   "01.27Y"
+  ]
+ },
+ {
+  "id": "01.28Z",
+  "label": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",
+  "naf2025": [
+   "01.13Y",
+   "01.28Y"
+  ]
+ },
+ {
+  "id": "01.29Z",
+  "label": "Autres cultures permanentes",
+  "naf2025": [
+   "01.29Y"
+  ]
+ },
+ {
+  "id": "01.30Z",
+  "label": "Reproduction de plantes",
+  "naf2025": [
+   "01.30Y"
+  ]
+ },
+ {
+  "id": "01.41Z",
+  "label": "Élevage de vaches laitières",
+  "naf2025": [
+   "01.41Y"
+  ]
+ },
+ {
+  "id": "01.42Z",
+  "label": "Élevage d'autres bovins et de buffles",
+  "naf2025": [
+   "01.41Y",
+   "01.42Y"
+  ]
+ },
+ {
+  "id": "01.43Z",
+  "label": "Élevage de chevaux et d'autres équidés",
+  "naf2025": [
+   "01.43Y"
+  ]
+ },
+ {
+  "id": "01.44Z",
+  "label": "Élevage de chameaux et d'autres camélidés",
+  "naf2025": [
+   "01.44Y"
+  ]
+ },
+ {
+  "id": "01.45Z",
+  "label": "Élevage d'ovins et de caprins",
+  "naf2025": [
+   "01.45Y"
+  ]
+ },
+ {
+  "id": "01.46Z",
+  "label": "Élevage de porcins",
+  "naf2025": [
+   "01.46Y"
+  ]
+ },
+ {
+  "id": "01.47Z",
+  "label": "Élevage de volailles",
+  "naf2025": [
+   "01.47Y"
+  ]
+ },
+ {
+  "id": "01.49Z",
+  "label": "Élevage d'autres animaux",
+  "naf2025": [
+   "01.47Y",
+   "01.48G",
+   "01.48H",
+   "01.48J"
+  ]
+ },
+ {
+  "id": "01.50Z",
+  "label": "Culture et élevage associés",
+  "naf2025": [
+   "01.50Y"
+  ]
+ },
+ {
+  "id": "01.61Z",
+  "label": "Activités de soutien aux cultures",
+  "naf2025": [
+   "01.61Y"
+  ]
+ },
+ {
+  "id": "01.62Z",
+  "label": "Activités de soutien à la production animale",
+  "naf2025": [
+   "01.47Y",
+   "01.62Y"
+  ]
+ },
+ {
+  "id": "01.63Z",
+  "label": "Traitement primaire des récoltes",
+  "naf2025": [
+   "01.63Y"
+  ]
+ },
+ {
+  "id": "01.64Z",
+  "label": "Traitement des semences",
+  "naf2025": [
+   "01.63Y"
+  ]
+ },
+ {
+  "id": "01.70Z",
+  "label": "Chasse, piégeage et services annexes",
+  "naf2025": [
+   "01.70Y"
+  ]
+ },
+ {
+  "id": "02.10Z",
+  "label": "Sylviculture et autres activités forestières",
+  "naf2025": [
+   "02.10Y"
+  ]
+ },
+ {
+  "id": "02.20Z",
+  "label": "Exploitation forestière",
+  "naf2025": [
+   "02.20Y"
+  ]
+ },
+ {
+  "id": "02.30Z",
+  "label": "Récolte de produits forestiers non ligneux poussant à l'état sauvage",
+  "naf2025": [
+   "02.30Y"
+  ]
+ },
+ {
+  "id": "02.40Z",
+  "label": "Services de soutien à l'exploitation forestière",
+  "naf2025": [
+   "02.40Y"
+  ]
+ },
+ {
+  "id": "03.11Z",
+  "label": "Pêche en mer",
+  "naf2025": [
+   "03.11Y",
+   "03.30Y"
+  ]
+ },
+ {
+  "id": "03.12Z",
+  "label": "Pêche en eau douce",
+  "naf2025": [
+   "03.12Y",
+   "03.30Y"
+  ]
+ },
+ {
+  "id": "03.21Z",
+  "label": "Aquaculture en mer",
+  "naf2025": [
+   "03.21Y",
+   "03.30Y"
+  ]
+ },
+ {
+  "id": "03.22Z",
+  "label": "Aquaculture en eau douce",
+  "naf2025": [
+   "01.48J",
+   "03.22Y",
+   "03.30Y"
+  ]
+ },
+ {
+  "id": "05.10Z",
+  "label": "Extraction de houille",
+  "naf2025": [
+   "05.10Y"
+  ]
+ },
+ {
+  "id": "05.20Z",
+  "label": "Extraction de lignite",
+  "naf2025": [
+   "05.20Y"
+  ]
+ },
+ {
+  "id": "06.10Z",
+  "label": "Extraction de pétrole brut",
+  "naf2025": [
+   "06.10Y"
+  ]
+ },
+ {
+  "id": "06.20Z",
+  "label": "Extraction de gaz naturel",
+  "naf2025": [
+   "06.20Y"
+  ]
+ },
+ {
+  "id": "07.10Z",
+  "label": "Extraction de minerais de fer",
+  "naf2025": [
+   "07.10Y"
+  ]
+ },
+ {
+  "id": "07.21Z",
+  "label": "Extraction de minerais d'uranium et de thorium",
+  "naf2025": [
+   "07.21Y"
+  ]
+ },
+ {
+  "id": "07.29Z",
+  "label": "Extraction d'autres minerais de métaux non ferreux",
+  "naf2025": [
+   "07.29Y"
+  ]
+ },
+ {
+  "id": "08.11Z",
+  "label": "Extraction de pierres ornementales et de construction, de calcaire industriel, de gypse, de craie et d'ardoise",
+  "naf2025": [
+   "08.11Y"
+  ]
+ },
+ {
+  "id": "08.12Z",
+  "label": "Exploitation de gravières et sablières, extraction d’argiles et de kaolin",
+  "naf2025": [
+   "08.12Y"
+  ]
+ },
+ {
+  "id": "08.91Z",
+  "label": "Extraction des minéraux chimiques et d'engrais minéraux",
+  "naf2025": [
+   "08.91Y"
+  ]
+ },
+ {
+  "id": "08.92Z",
+  "label": "Extraction de tourbe",
+  "naf2025": [
+   "08.92Y"
+  ]
+ },
+ {
+  "id": "08.93Z",
+  "label": "Production de sel",
+  "naf2025": [
+   "08.93Y"
+  ]
+ },
+ {
+  "id": "08.99Z",
+  "label": "Autres activités extractives n.c.a.",
+  "naf2025": [
+   "08.99Y"
+  ]
+ },
+ {
+  "id": "09.10Z",
+  "label": "Activités de soutien à l'extraction d'hydrocarbures",
+  "naf2025": [
+   "09.10Y"
+  ]
+ },
+ {
+  "id": "09.90Z",
+  "label": "Activités de soutien aux autres industries extractives",
+  "naf2025": [
+   "09.90Y"
+  ]
+ },
+ {
+  "id": "10.11Z",
+  "label": "Transformation et conservation de la viande de boucherie",
+  "naf2025": [
+   "10.11Y"
+  ]
+ },
+ {
+  "id": "10.12Z",
+  "label": "Transformation et conservation de la viande de volaille",
+  "naf2025": [
+   "10.12Y"
+  ]
+ },
+ {
+  "id": "10.13A",
+  "label": "Préparation industrielle de produits à base de viande",
+  "naf2025": [
+   "10.13G",
+   "10.13H",
+   "10.89Y"
+  ]
+ },
+ {
+  "id": "10.13B",
+  "label": "Charcuterie",
+  "naf2025": [
+   "10.13H"
+  ]
+ },
+ {
+  "id": "10.20Z",
+  "label": "Transformation et conservation de poisson, de crustacés et de mollusques",
+  "naf2025": [
+   "10.20Y"
+  ]
+ },
+ {
+  "id": "10.31Z",
+  "label": "Transformation et conservation de pommes de terre",
+  "naf2025": [
+   "10.31Y"
+  ]
+ },
+ {
+  "id": "10.32Z",
+  "label": "Préparation de jus de fruits et légumes",
+  "naf2025": [
+   "10.32Y"
+  ]
+ },
+ {
+  "id": "10.39A",
+  "label": "Autre transformation et conservation de légumes",
+  "naf2025": [
+   "10.39G"
+  ]
+ },
+ {
+  "id": "10.39B",
+  "label": "Transformation et conservation de fruits",
+  "naf2025": [
+   "10.39H"
+  ]
+ },
+ {
+  "id": "10.41A",
+  "label": "Fabrication d'huiles et graisses brutes",
+  "naf2025": [
+   "10.41Y"
+  ]
+ },
+ {
+  "id": "10.41B",
+  "label": "Fabrication d'huiles et graisses raffinées",
+  "naf2025": [
+   "10.41Y"
+  ]
+ },
+ {
+  "id": "10.42Z",
+  "label": "Fabrication de margarine et graisses comestibles similaires",
+  "naf2025": [
+   "10.42Y"
+  ]
+ },
+ {
+  "id": "10.51A",
+  "label": "Fabrication de lait liquide et de produits frais",
+  "naf2025": [
+   "10.51G"
+  ]
+ },
+ {
+  "id": "10.51B",
+  "label": "Fabrication de beurre",
+  "naf2025": [
+   "10.51J"
+  ]
+ },
+ {
+  "id": "10.51C",
+  "label": "Fabrication de fromage",
+  "naf2025": [
+   "10.51H"
+  ]
+ },
+ {
+  "id": "10.51D",
+  "label": "Fabrication d'autres produits laitiers",
+  "naf2025": [
+   "10.51J"
+  ]
+ },
+ {
+  "id": "10.52Z",
+  "label": "Fabrication de glaces et sorbets",
+  "naf2025": [
+   "10.52Y"
+  ]
+ },
+ {
+  "id": "10.61A",
+  "label": "Meunerie",
+  "naf2025": [
+   "10.61G",
+   "10.62Y"
+  ]
+ },
+ {
+  "id": "10.61B",
+  "label": "Autres activités du travail des grains",
+  "naf2025": [
+   "10.61H"
+  ]
+ },
+ {
+  "id": "10.62Z",
+  "label": "Fabrication de produits amylacés",
+  "naf2025": [
+   "10.62Y"
+  ]
+ },
+ {
+  "id": "10.71A",
+  "label": "Fabrication industrielle de pain et de pâtisserie fraîche",
+  "naf2025": [
+   "10.61H",
+   "10.71G"
+  ]
+ },
+ {
+  "id": "10.71B",
+  "label": "Cuisson de produits de boulangerie",
+  "naf2025": [
+   "47.24Y"
+  ]
+ },
+ {
+  "id": "10.71C",
+  "label": "Boulangerie et boulangerie-pâtisserie",
+  "naf2025": [
+   "10.71H"
+  ]
+ },
+ {
+  "id": "10.71D",
+  "label": "Pâtisserie",
+  "naf2025": [
+   "10.71J"
+  ]
+ },
+ {
+  "id": "10.72Z",
+  "label": "Fabrication de biscuits, biscottes et pâtisseries de conservation",
+  "naf2025": [
+   "10.72Y"
+  ]
+ },
+ {
+  "id": "10.73Z",
+  "label": "Fabrication de pâtes alimentaires",
+  "naf2025": [
+   "10.73Y"
+  ]
+ },
+ {
+  "id": "10.81Z",
+  "label": "Fabrication de sucre",
+  "naf2025": [
+   "10.81Y"
+  ]
+ },
+ {
+  "id": "10.82Z",
+  "label": "Fabrication de cacao, chocolat et de produits de confiserie",
+  "naf2025": [
+   "10.82Y"
+  ]
+ },
+ {
+  "id": "10.83Z",
+  "label": "Transformation du thé et du café",
+  "naf2025": [
+   "10.83Y"
+  ]
+ },
+ {
+  "id": "10.84Z",
+  "label": "Fabrication de condiments et assaisonnements",
+  "naf2025": [
+   "10.84Y"
+  ]
+ },
+ {
+  "id": "10.85Z",
+  "label": "Fabrication de plats préparés",
+  "naf2025": [
+   "10.85Y"
+  ]
+ },
+ {
+  "id": "10.86Z",
+  "label": "Fabrication d'aliments homogénéisés et diététiques",
+  "naf2025": [
+   "10.61G",
+   "10.61H",
+   "10.62Y",
+   "10.71G",
+   "10.71H",
+   "10.71J",
+   "10.72Y",
+   "10.73Y",
+   "10.86Y"
+  ]
+ },
+ {
+  "id": "10.89Z",
+  "label": "Fabrication d'autres produits alimentaires n.c.a.",
+  "naf2025": [
+   "10.89Y",
+   "11.07H"
+  ]
+ },
+ {
+  "id": "10.91Z",
+  "label": "Fabrication d'aliments pour animaux de ferme",
+  "naf2025": [
+   "10.91Y"
+  ]
+ },
+ {
+  "id": "10.92Z",
+  "label": "Fabrication d'aliments pour animaux de compagnie",
+  "naf2025": [
+   "10.92Y"
+  ]
+ },
+ {
+  "id": "11.01Z",
+  "label": "Production de boissons alcooliques distillées",
+  "naf2025": [
+   "11.01Y"
+  ]
+ },
+ {
+  "id": "11.02A",
+  "label": "Fabrication de vins effervescents",
+  "naf2025": [
+   "11.02G"
+  ]
+ },
+ {
+  "id": "11.02B",
+  "label": "Vinification",
+  "naf2025": [
+   "11.02H"
+  ]
+ },
+ {
+  "id": "11.03Z",
+  "label": "Fabrication de cidre et de vins de fruits",
+  "naf2025": [
+   "11.03Y"
+  ]
+ },
+ {
+  "id": "11.04Z",
+  "label": "Production d'autres boissons fermentées non distillées",
+  "naf2025": [
+   "11.04Y"
+  ]
+ },
+ {
+  "id": "11.05Z",
+  "label": "Fabrication de bière",
+  "naf2025": [
+   "11.05Y"
+  ]
+ },
+ {
+  "id": "11.06Z",
+  "label": "Fabrication de malt",
+  "naf2025": [
+   "11.06Y"
+  ]
+ },
+ {
+  "id": "11.07A",
+  "label": "Industrie des eaux de table",
+  "naf2025": [
+   "11.07G"
+  ]
+ },
+ {
+  "id": "11.07B",
+  "label": "Production de boissons rafraîchissantes",
+  "naf2025": [
+   "10.51G",
+   "10.89Y",
+   "11.07H"
+  ]
+ },
+ {
+  "id": "12.00Z",
+  "label": "Fabrication de produits à base de tabac",
+  "naf2025": [
+   "12.00Y"
+  ]
+ },
+ {
+  "id": "13.10Z",
+  "label": "Préparation de fibres textiles et filature",
+  "naf2025": [
+   "13.10Y"
+  ]
+ },
+ {
+  "id": "13.20Z",
+  "label": "Tissage",
+  "naf2025": [
+   "13.20Y",
+   "13.96Y",
+   "23.99Y"
+  ]
+ },
+ {
+  "id": "13.30Z",
+  "label": "Ennoblissement textile",
+  "naf2025": [
+   "13.30Y"
+  ]
+ },
+ {
+  "id": "13.91Z",
+  "label": "Fabrication d'étoffes à mailles",
+  "naf2025": [
+   "13.91Y"
+  ]
+ },
+ {
+  "id": "13.92Z",
+  "label": "Fabrication d'articles textiles, sauf habillement",
+  "naf2025": [
+   "13.92Y",
+   "13.96Y"
+  ]
+ },
+ {
+  "id": "13.93Z",
+  "label": "Fabrication de tapis et moquettes",
+  "naf2025": [
+   "13.93Y"
+  ]
+ },
+ {
+  "id": "13.94Z",
+  "label": "Fabrication de ficelles, cordes et filets",
+  "naf2025": [
+   "13.94Y"
+  ]
+ },
+ {
+  "id": "13.95Z",
+  "label": "Fabrication de non-tissés, sauf habillement",
+  "naf2025": [
+   "13.95Y"
+  ]
+ },
+ {
+  "id": "13.96Z",
+  "label": "Fabrication d'autres textiles techniques et industriels",
+  "naf2025": [
+   "13.96Y"
+  ]
+ },
+ {
+  "id": "13.99Z",
+  "label": "Fabrication d'autres textiles n.c.a.",
+  "naf2025": [
+   "13.99Y"
+  ]
+ },
+ {
+  "id": "14.11Z",
+  "label": "Fabrication de vêtements en cuir",
+  "naf2025": [
+   "14.24Y"
+  ]
+ },
+ {
+  "id": "14.12Z",
+  "label": "Fabrication de vêtements de travail",
+  "naf2025": [
+   "14.23Y"
+  ]
+ },
+ {
+  "id": "14.13Z",
+  "label": "Fabrication de vêtements de dessus",
+  "naf2025": [
+   "14.10Y",
+   "14.21Y"
+  ]
+ },
+ {
+  "id": "14.14Z",
+  "label": "Fabrication de vêtements de dessous",
+  "naf2025": [
+   "14.10Y",
+   "14.21Y",
+   "14.22Y"
+  ]
+ },
+ {
+  "id": "14.19Z",
+  "label": "Fabrication d'autres vêtements et accessoires",
+  "naf2025": [
+   "14.10Y",
+   "14.21Y",
+   "14.22Y",
+   "14.29Y"
+  ]
+ },
+ {
+  "id": "14.20Z",
+  "label": "Fabrication d'articles en fourrure",
+  "naf2025": [
+   "14.24Y"
+  ]
+ },
+ {
+  "id": "14.31Z",
+  "label": "Fabrication d'articles chaussants à mailles",
+  "naf2025": [
+   "14.10Y"
+  ]
+ },
+ {
+  "id": "14.39Z",
+  "label": "Fabrication d'autres articles à mailles",
+  "naf2025": [
+   "14.10Y"
+  ]
+ },
+ {
+  "id": "15.11Z",
+  "label": "Apprêt et tannage des cuirs ; préparation et teinture des fourrures",
+  "naf2025": [
+   "15.11Y"
+  ]
+ },
+ {
+  "id": "15.12Z",
+  "label": "Fabrication d'articles de voyage, de maroquinerie et de sellerie",
+  "naf2025": [
+   "15.12Y"
+  ]
+ },
+ {
+  "id": "15.20Z",
+  "label": "Fabrication de chaussures",
+  "naf2025": [
+   "15.20Y"
+  ]
+ },
+ {
+  "id": "16.10A",
+  "label": "Sciage et rabotage du bois, hors imprégnation",
+  "naf2025": [
+   "16.11Y"
+  ]
+ },
+ {
+  "id": "16.10B",
+  "label": "Imprégnation du bois",
+  "naf2025": [
+   "16.12Y"
+  ]
+ },
+ {
+  "id": "16.21Z",
+  "label": "Fabrication de placage et de panneaux de bois",
+  "naf2025": [
+   "16.21Y",
+   "16.27Y"
+  ]
+ },
+ {
+  "id": "16.22Z",
+  "label": "Fabrication de parquets assemblés",
+  "naf2025": [
+   "16.22Y",
+   "16.27Y"
+  ]
+ },
+ {
+  "id": "16.23Z",
+  "label": "Fabrication de charpentes et d'autres menuiseries",
+  "naf2025": [
+   "16.23Y",
+   "16.25Y",
+   "16.27Y"
+  ]
+ },
+ {
+  "id": "16.24Z",
+  "label": "Fabrication d'emballages en bois",
+  "naf2025": [
+   "16.24Y",
+   "16.27Y"
+  ]
+ },
+ {
+  "id": "16.29Z",
+  "label": "Fabrication d'objets divers en bois ; fabrication d'objets en liège, vannerie et sparterie",
+  "naf2025": [
+   "15.20Y",
+   "16.26Y",
+   "16.27Y",
+   "16.28Y"
+  ]
+ },
+ {
+  "id": "17.11Z",
+  "label": "Fabrication de pâte à papier",
+  "naf2025": [
+   "17.11Y"
+  ]
+ },
+ {
+  "id": "17.12Z",
+  "label": "Fabrication de papier et de carton",
+  "naf2025": [
+   "17.12Y"
+  ]
+ },
+ {
+  "id": "17.21A",
+  "label": "Fabrication de carton ondulé",
+  "naf2025": [
+   "17.21Y"
+  ]
+ },
+ {
+  "id": "17.21B",
+  "label": "Fabrication de cartonnages",
+  "naf2025": [
+   "17.21Y"
+  ]
+ },
+ {
+  "id": "17.21C",
+  "label": "Fabrication d'emballages en papier",
+  "naf2025": [
+   "17.21Y"
+  ]
+ },
+ {
+  "id": "17.22Z",
+  "label": "Fabrication d'articles en papier à usage sanitaire ou domestique",
+  "naf2025": [
+   "17.22Y"
+  ]
+ },
+ {
+  "id": "17.23Z",
+  "label": "Fabrication d'articles de papeterie",
+  "naf2025": [
+   "17.23Y"
+  ]
+ },
+ {
+  "id": "17.24Z",
+  "label": "Fabrication de papiers peints",
+  "naf2025": [
+   "17.24Y"
+  ]
+ },
+ {
+  "id": "17.29Z",
+  "label": "Fabrication d'autres articles en papier ou en carton",
+  "naf2025": [
+   "17.25Y"
+  ]
+ },
+ {
+  "id": "18.11Z",
+  "label": "Imprimerie de journaux",
+  "naf2025": [
+   "18.11Y"
+  ]
+ },
+ {
+  "id": "18.12Z",
+  "label": "Autre imprimerie (labeur)",
+  "naf2025": [
+   "13.30Y",
+   "18.12Y"
+  ]
+ },
+ {
+  "id": "18.13Z",
+  "label": "Activités de pré-presse",
+  "naf2025": [
+   "18.13Y"
+  ]
+ },
+ {
+  "id": "18.14Z",
+  "label": "Reliure et activités connexes",
+  "naf2025": [
+   "18.14Y"
+  ]
+ },
+ {
+  "id": "18.20Z",
+  "label": "Reproduction d'enregistrements",
+  "naf2025": [
+   "18.20Y"
+  ]
+ },
+ {
+  "id": "19.10Z",
+  "label": "Cokéfaction",
+  "naf2025": [
+   "19.10Y"
+  ]
+ },
+ {
+  "id": "19.20Z",
+  "label": "Raffinage du pétrole",
+  "naf2025": [
+   "19.20Y"
+  ]
+ },
+ {
+  "id": "20.11Z",
+  "label": "Fabrication de gaz industriels",
+  "naf2025": [
+   "20.11Y",
+   "20.14Y"
+  ]
+ },
+ {
+  "id": "20.12Z",
+  "label": "Fabrication de colorants et de pigments",
+  "naf2025": [
+   "20.12Y"
+  ]
+ },
+ {
+  "id": "20.13A",
+  "label": "Enrichissement et retraitement de matières nucléaires",
+  "naf2025": [
+   "20.13Y"
+  ]
+ },
+ {
+  "id": "20.13B",
+  "label": "Fabrication d'autres produits chimiques inorganiques de base n.c.a.",
+  "naf2025": [
+   "20.13Y"
+  ]
+ },
+ {
+  "id": "20.14Z",
+  "label": "Fabrication d'autres produits chimiques organiques de base",
+  "naf2025": [
+   "20.14Y",
+   "20.51Y"
+  ]
+ },
+ {
+  "id": "20.15Z",
+  "label": "Fabrication de produits azotés et d'engrais",
+  "naf2025": [
+   "20.15Y"
+  ]
+ },
+ {
+  "id": "20.16Z",
+  "label": "Fabrication de matières plastiques de base",
+  "naf2025": [
+   "20.16Y"
+  ]
+ },
+ {
+  "id": "20.17Z",
+  "label": "Fabrication de caoutchouc synthétique",
+  "naf2025": [
+   "20.17Y"
+  ]
+ },
+ {
+  "id": "20.20Z",
+  "label": "Fabrication de pesticides et d’autres produits agrochimiques",
+  "naf2025": [
+   "20.20Y"
+  ]
+ },
+ {
+  "id": "20.30Z",
+  "label": "Fabrication de peintures, vernis, encres et mastics",
+  "naf2025": [
+   "20.30Y"
+  ]
+ },
+ {
+  "id": "20.41Z",
+  "label": "Fabrication de savons, détergents et produits d'entretien",
+  "naf2025": [
+   "20.41Y"
+  ]
+ },
+ {
+  "id": "20.42Z",
+  "label": "Fabrication de parfums et de produits pour la toilette",
+  "naf2025": [
+   "20.42Y"
+  ]
+ },
+ {
+  "id": "20.51Z",
+  "label": "Fabrication de produits explosifs",
+  "naf2025": [
+   "20.59Y"
+  ]
+ },
+ {
+  "id": "20.52Z",
+  "label": "Fabrication de colles",
+  "naf2025": [
+   "20.59Y"
+  ]
+ },
+ {
+  "id": "20.53Z",
+  "label": "Fabrication d'huiles essentielles",
+  "naf2025": [
+   "20.59Y"
+  ]
+ },
+ {
+  "id": "20.59Z",
+  "label": "Fabrication d'autres produits chimiques n.c.a.",
+  "naf2025": [
+   "20.51Y",
+   "20.59Y"
+  ]
+ },
+ {
+  "id": "20.60Z",
+  "label": "Fabrication de fibres artificielles ou synthétiques",
+  "naf2025": [
+   "20.60Y"
+  ]
+ },
+ {
+  "id": "21.10Z",
+  "label": "Fabrication de produits pharmaceutiques de base",
+  "naf2025": [
+   "21.10Y"
+  ]
+ },
+ {
+  "id": "21.20Z",
+  "label": "Fabrication de préparations pharmaceutiques",
+  "naf2025": [
+   "21.20Y"
+  ]
+ },
+ {
+  "id": "22.11Z",
+  "label": "Fabrication et rechapage de pneumatiques",
+  "naf2025": [
+   "22.11Y"
+  ]
+ },
+ {
+  "id": "22.19Z",
+  "label": "Fabrication d'autres articles en caoutchouc",
+  "naf2025": [
+   "15.20Y",
+   "22.12Y"
+  ]
+ },
+ {
+  "id": "22.21Z",
+  "label": "Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",
+  "naf2025": [
+   "22.21Y",
+   "22.25Y"
+  ]
+ },
+ {
+  "id": "22.22Z",
+  "label": "Fabrication d'emballages en matières plastiques",
+  "naf2025": [
+   "22.22Y",
+   "22.25Y"
+  ]
+ },
+ {
+  "id": "22.23Z",
+  "label": "Fabrication d'éléments en matières plastiques pour la construction",
+  "naf2025": [
+   "22.23Y",
+   "22.24Y",
+   "22.25Y",
+   "23.66Y"
+  ]
+ },
+ {
+  "id": "22.29A",
+  "label": "Fabrication de pièces techniques à base de matières plastiques",
+  "naf2025": [
+   "15.20Y",
+   "22.25Y"
+  ]
+ },
+ {
+  "id": "22.29B",
+  "label": "Fabrication de produits de consommation courante en matières plastiques",
+  "naf2025": [
+   "15.20Y",
+   "22.21Y",
+   "22.25Y",
+   "22.26Y"
+  ]
+ },
+ {
+  "id": "23.11Z",
+  "label": "Fabrication de verre plat",
+  "naf2025": [
+   "23.11Y"
+  ]
+ },
+ {
+  "id": "23.12Z",
+  "label": "Façonnage et transformation du verre plat",
+  "naf2025": [
+   "23.12Y",
+   "29.32Y"
+  ]
+ },
+ {
+  "id": "23.13Z",
+  "label": "Fabrication de verre creux",
+  "naf2025": [
+   "23.13Y"
+  ]
+ },
+ {
+  "id": "23.14Z",
+  "label": "Fabrication de fibres de verre",
+  "naf2025": [
+   "23.14Y"
+  ]
+ },
+ {
+  "id": "23.19Z",
+  "label": "Fabrication et façonnage d'autres articles en verre, y compris verre technique",
+  "naf2025": [
+   "23.15Y"
+  ]
+ },
+ {
+  "id": "23.20Z",
+  "label": "Fabrication de produits réfractaires",
+  "naf2025": [
+   "23.20Y"
+  ]
+ },
+ {
+  "id": "23.31Z",
+  "label": "Fabrication de carreaux en céramique",
+  "naf2025": [
+   "23.31Y"
+  ]
+ },
+ {
+  "id": "23.32Z",
+  "label": "Fabrication de briques, tuiles et produits de construction, en terre cuite",
+  "naf2025": [
+   "23.32Y"
+  ]
+ },
+ {
+  "id": "23.41Z",
+  "label": "Fabrication d'articles céramiques à usage domestique ou ornemental",
+  "naf2025": [
+   "23.41Y"
+  ]
+ },
+ {
+  "id": "23.42Z",
+  "label": "Fabrication d'appareils sanitaires en céramique",
+  "naf2025": [
+   "23.42Y",
+   "31.00H"
+  ]
+ },
+ {
+  "id": "23.43Z",
+  "label": "Fabrication d'isolateurs et pièces isolantes en céramique",
+  "naf2025": [
+   "23.43Y"
+  ]
+ },
+ {
+  "id": "23.44Z",
+  "label": "Fabrication d'autres produits céramiques à usage technique",
+  "naf2025": [
+   "23.44Y"
+  ]
+ },
+ {
+  "id": "23.49Z",
+  "label": "Fabrication d'autres produits céramiques",
+  "naf2025": [
+   "23.45Y"
+  ]
+ },
+ {
+  "id": "23.51Z",
+  "label": "Fabrication de ciment",
+  "naf2025": [
+   "23.51Y"
+  ]
+ },
+ {
+  "id": "23.52Z",
+  "label": "Fabrication de chaux et plâtre",
+  "naf2025": [
+   "23.52Y"
+  ]
+ },
+ {
+  "id": "23.61Z",
+  "label": "Fabrication d'éléments en béton pour la construction",
+  "naf2025": [
+   "23.61Y"
+  ]
+ },
+ {
+  "id": "23.62Z",
+  "label": "Fabrication d'éléments en plâtre pour la construction",
+  "naf2025": [
+   "23.62Y"
+  ]
+ },
+ {
+  "id": "23.63Z",
+  "label": "Fabrication de béton prêt à l'emploi",
+  "naf2025": [
+   "23.63Y"
+  ]
+ },
+ {
+  "id": "23.64Z",
+  "label": "Fabrication de mortiers et bétons secs",
+  "naf2025": [
+   "23.64Y"
+  ]
+ },
+ {
+  "id": "23.65Z",
+  "label": "Fabrication d'ouvrages en fibre-ciment",
+  "naf2025": [
+   "23.65Y"
+  ]
+ },
+ {
+  "id": "23.69Z",
+  "label": "Fabrication d'autres ouvrages en béton, en ciment ou en plâtre",
+  "naf2025": [
+   "23.66Y",
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "23.70Z",
+  "label": "Taille, façonnage et finissage de pierres",
+  "naf2025": [
+   "23.70Y",
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "23.91Z",
+  "label": "Fabrication de produits abrasifs",
+  "naf2025": [
+   "23.91Y"
+  ]
+ },
+ {
+  "id": "23.99Z",
+  "label": "Fabrication d'autres produits minéraux non métalliques n.c.a.",
+  "naf2025": [
+   "23.99Y"
+  ]
+ },
+ {
+  "id": "24.10Z",
+  "label": "Sidérurgie",
+  "naf2025": [
+   "24.10Y"
+  ]
+ },
+ {
+  "id": "24.20Z",
+  "label": "Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",
+  "naf2025": [
+   "24.20Y"
+  ]
+ },
+ {
+  "id": "24.31Z",
+  "label": "Étirage à froid de barres",
+  "naf2025": [
+   "24.31Y"
+  ]
+ },
+ {
+  "id": "24.32Z",
+  "label": "Laminage à froid de feuillards",
+  "naf2025": [
+   "24.32Y"
+  ]
+ },
+ {
+  "id": "24.33Z",
+  "label": "Profilage à froid par formage ou pliage",
+  "naf2025": [
+   "24.33Y"
+  ]
+ },
+ {
+  "id": "24.34Z",
+  "label": "Tréfilage à froid",
+  "naf2025": [
+   "24.34Y"
+  ]
+ },
+ {
+  "id": "24.41Z",
+  "label": "Production de métaux précieux",
+  "naf2025": [
+   "24.41Y"
+  ]
+ },
+ {
+  "id": "24.42Z",
+  "label": "Métallurgie de l'aluminium",
+  "naf2025": [
+   "24.42Y"
+  ]
+ },
+ {
+  "id": "24.43Z",
+  "label": "Métallurgie du plomb, du zinc ou de l'étain",
+  "naf2025": [
+   "24.43Y"
+  ]
+ },
+ {
+  "id": "24.44Z",
+  "label": "Métallurgie du cuivre",
+  "naf2025": [
+   "24.44Y"
+  ]
+ },
+ {
+  "id": "24.45Z",
+  "label": "Métallurgie des autres métaux non ferreux",
+  "naf2025": [
+   "24.45Y",
+   "38.21Y"
+  ]
+ },
+ {
+  "id": "24.46Z",
+  "label": "Élaboration et transformation de matières nucléaires",
+  "naf2025": [
+   "24.46Y"
+  ]
+ },
+ {
+  "id": "24.51Z",
+  "label": "Fonderie de fonte",
+  "naf2025": [
+   "24.51Y"
+  ]
+ },
+ {
+  "id": "24.52Z",
+  "label": "Fonderie d'acier",
+  "naf2025": [
+   "24.52Y"
+  ]
+ },
+ {
+  "id": "24.53Z",
+  "label": "Fonderie de métaux légers",
+  "naf2025": [
+   "24.53Y",
+   "24.54Y"
+  ]
+ },
+ {
+  "id": "24.54Z",
+  "label": "Fonderie d'autres métaux non ferreux",
+  "naf2025": [
+   "24.54Y"
+  ]
+ },
+ {
+  "id": "25.11Z",
+  "label": "Fabrication de structures métalliques et de parties de structures",
+  "naf2025": [
+   "25.11Y"
+  ]
+ },
+ {
+  "id": "25.12Z",
+  "label": "Fabrication de portes et fenêtres en métal",
+  "naf2025": [
+   "25.12Y"
+  ]
+ },
+ {
+  "id": "25.21Z",
+  "label": "Fabrication de radiateurs et de chaudières pour le chauffage central",
+  "naf2025": [
+   "25.21Y",
+   "28.21Y"
+  ]
+ },
+ {
+  "id": "25.29Z",
+  "label": "Fabrication d'autres réservoirs, citernes et conteneurs métalliques",
+  "naf2025": [
+   "25.22Y"
+  ]
+ },
+ {
+  "id": "25.30Z",
+  "label": "Fabrication de générateurs de vapeur, à l'exception des chaudières pour le chauffage central",
+  "naf2025": [
+   "25.21Y"
+  ]
+ },
+ {
+  "id": "25.40Z",
+  "label": "Fabrication d'armes et de munitions",
+  "naf2025": [
+   "25.30Y"
+  ]
+ },
+ {
+  "id": "25.50A",
+  "label": "Forge, estampage, matriçage ; métallurgie des poudres",
+  "naf2025": [
+   "25.40Y"
+  ]
+ },
+ {
+  "id": "25.50B",
+  "label": "Découpage, emboutissage",
+  "naf2025": [
+   "25.40Y"
+  ]
+ },
+ {
+  "id": "25.61Z",
+  "label": "Traitement et revêtement des métaux",
+  "naf2025": [
+   "25.51Y",
+   "25.52Y",
+   "25.53Y"
+  ]
+ },
+ {
+  "id": "25.62A",
+  "label": "Décolletage",
+  "naf2025": [
+   "25.53Y"
+  ]
+ },
+ {
+  "id": "25.62B",
+  "label": "Mécanique industrielle",
+  "naf2025": [
+   "25.53Y"
+  ]
+ },
+ {
+  "id": "25.71Z",
+  "label": "Fabrication de coutellerie",
+  "naf2025": [
+   "25.61Y"
+  ]
+ },
+ {
+  "id": "25.72Z",
+  "label": "Fabrication de serrures et de ferrures",
+  "naf2025": [
+   "25.62Y"
+  ]
+ },
+ {
+  "id": "25.73A",
+  "label": "Fabrication de moules et modèles",
+  "naf2025": [
+   "25.63Y"
+  ]
+ },
+ {
+  "id": "25.73B",
+  "label": "Fabrication d'autres outillages",
+  "naf2025": [
+   "25.63Y"
+  ]
+ },
+ {
+  "id": "25.91Z",
+  "label": "Fabrication de fûts et emballages métalliques similaires",
+  "naf2025": [
+   "25.91Y"
+  ]
+ },
+ {
+  "id": "25.92Z",
+  "label": "Fabrication d'emballages métalliques légers",
+  "naf2025": [
+   "25.92Y"
+  ]
+ },
+ {
+  "id": "25.93Z",
+  "label": "Fabrication d'articles en fils métalliques, de chaînes et de ressorts",
+  "naf2025": [
+   "25.93Y"
+  ]
+ },
+ {
+  "id": "25.94Z",
+  "label": "Fabrication de vis et de boulons",
+  "naf2025": [
+   "25.94Y"
+  ]
+ },
+ {
+  "id": "25.99A",
+  "label": "Fabrication d'articles métalliques ménagers",
+  "naf2025": [
+   "25.99Y"
+  ]
+ },
+ {
+  "id": "25.99B",
+  "label": "Fabrication d'autres articles métalliques",
+  "naf2025": [
+   "25.99Y"
+  ]
+ },
+ {
+  "id": "26.11Z",
+  "label": "Fabrication de composants électroniques",
+  "naf2025": [
+   "26.11Y"
+  ]
+ },
+ {
+  "id": "26.12Z",
+  "label": "Fabrication de cartes électroniques assemblées",
+  "naf2025": [
+   "26.12Y"
+  ]
+ },
+ {
+  "id": "26.20Z",
+  "label": "Fabrication d'ordinateurs et d'équipements périphériques",
+  "naf2025": [
+   "26.20Y",
+   "26.40Y"
+  ]
+ },
+ {
+  "id": "26.30Z",
+  "label": "Fabrication d'équipements de communication",
+  "naf2025": [
+   "26.30Y",
+   "26.51Y"
+  ]
+ },
+ {
+  "id": "26.40Z",
+  "label": "Fabrication de produits électroniques grand public",
+  "naf2025": [
+   "26.40Y"
+  ]
+ },
+ {
+  "id": "26.51A",
+  "label": "Fabrication d'équipements d'aide à la navigation",
+  "naf2025": [
+   "26.51Y"
+  ]
+ },
+ {
+  "id": "26.51B",
+  "label": "Fabrication d'instrumentation scientifique et technique",
+  "naf2025": [
+   "26.51Y"
+  ]
+ },
+ {
+  "id": "26.52Z",
+  "label": "Horlogerie",
+  "naf2025": [
+   "26.52Y"
+  ]
+ },
+ {
+  "id": "26.60Z",
+  "label": "Fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeutiques",
+  "naf2025": [
+   "26.60Y"
+  ]
+ },
+ {
+  "id": "26.70Z",
+  "label": "Fabrication de matériels optique et photographique",
+  "naf2025": [
+   "26.70Y"
+  ]
+ },
+ {
+  "id": "26.80Z",
+  "label": "Fabrication de supports magnétiques et optiques",
+  "naf2025": [
+   "26.70Y"
+  ]
+ },
+ {
+  "id": "27.11Z",
+  "label": "Fabrication de moteurs, génératrices et transformateurs électriques",
+  "naf2025": [
+   "27.11Y",
+   "29.10Y"
+  ]
+ },
+ {
+  "id": "27.12Z",
+  "label": "Fabrication de matériel de distribution et de commande électrique",
+  "naf2025": [
+   "27.12Y",
+   "27.90Y"
+  ]
+ },
+ {
+  "id": "27.20Z",
+  "label": "Fabrication de piles et d'accumulateurs électriques",
+  "naf2025": [
+   "27.20Y"
+  ]
+ },
+ {
+  "id": "27.31Z",
+  "label": "Fabrication de câbles de fibres optiques",
+  "naf2025": [
+   "27.31Y"
+  ]
+ },
+ {
+  "id": "27.32Z",
+  "label": "Fabrication d'autres fils et câbles électroniques ou électriques",
+  "naf2025": [
+   "27.32Y"
+  ]
+ },
+ {
+  "id": "27.33Z",
+  "label": "Fabrication de matériel d'installation électrique",
+  "naf2025": [
+   "27.33Y"
+  ]
+ },
+ {
+  "id": "27.40Z",
+  "label": "Fabrication d'appareils d'éclairage électrique",
+  "naf2025": [
+   "27.40Y"
+  ]
+ },
+ {
+  "id": "27.51Z",
+  "label": "Fabrication d'appareils électroménagers",
+  "naf2025": [
+   "27.51Y"
+  ]
+ },
+ {
+  "id": "27.52Z",
+  "label": "Fabrication d'appareils ménagers non électriques",
+  "naf2025": [
+   "27.52Y"
+  ]
+ },
+ {
+  "id": "27.90Z",
+  "label": "Fabrication d'autres matériels électriques",
+  "naf2025": [
+   "27.11Y",
+   "27.90Y",
+   "29.31Y",
+   "32.99Y"
+  ]
+ },
+ {
+  "id": "28.11Z",
+  "label": "Fabrication de moteurs et turbines, à l'exception des moteurs d’avions et de véhicules",
+  "naf2025": [
+   "28.11Y",
+   "29.32Y",
+   "30.91Y"
+  ]
+ },
+ {
+  "id": "28.12Z",
+  "label": "Fabrication d'équipements hydrauliques et pneumatiques",
+  "naf2025": [
+   "28.12Y"
+  ]
+ },
+ {
+  "id": "28.13Z",
+  "label": "Fabrication d'autres pompes et compresseurs",
+  "naf2025": [
+   "28.13G",
+   "28.13H"
+  ]
+ },
+ {
+  "id": "28.14Z",
+  "label": "Fabrication d'autres articles de robinetterie",
+  "naf2025": [
+   "28.14Y"
+  ]
+ },
+ {
+  "id": "28.15Z",
+  "label": "Fabrication d'engrenages et d'organes mécaniques de transmission",
+  "naf2025": [
+   "28.15Y"
+  ]
+ },
+ {
+  "id": "28.21Z",
+  "label": "Fabrication de fours et brûleurs",
+  "naf2025": [
+   "28.21Y",
+   "28.25Y"
+  ]
+ },
+ {
+  "id": "28.22Z",
+  "label": "Fabrication de matériel de levage et de manutention",
+  "naf2025": [
+   "28.22Y"
+  ]
+ },
+ {
+  "id": "28.23Z",
+  "label": "Fabrication de machines et d'équipements de bureau (à l'exception des ordinateurs et équipements périphériques)",
+  "naf2025": [
+   "26.20Y",
+   "28.23Y"
+  ]
+ },
+ {
+  "id": "28.24Z",
+  "label": "Fabrication d'outillage portatif à moteur incorporé",
+  "naf2025": [
+   "28.24Y"
+  ]
+ },
+ {
+  "id": "28.25Z",
+  "label": "Fabrication d'équipements aérauliques et frigorifiques industriels",
+  "naf2025": [
+   "28.25Y",
+   "29.32Y"
+  ]
+ },
+ {
+  "id": "28.29A",
+  "label": "Fabrication d'équipements d'emballage, de conditionnement et de pesage",
+  "naf2025": [
+   "28.29Y"
+  ]
+ },
+ {
+  "id": "28.29B",
+  "label": "Fabrication d'autres machines d'usage général",
+  "naf2025": [
+   "28.29Y",
+   "28.93Y"
+  ]
+ },
+ {
+  "id": "28.30Z",
+  "label": "Fabrication de machines agricoles et forestières",
+  "naf2025": [
+   "28.30Y"
+  ]
+ },
+ {
+  "id": "28.41Z",
+  "label": "Fabrication de machines-outils pour le travail des métaux",
+  "naf2025": [
+   "28.41Y",
+   "28.97Y"
+  ]
+ },
+ {
+  "id": "28.49Z",
+  "label": "Fabrication d'autres machines-outils",
+  "naf2025": [
+   "27.90Y",
+   "28.41Y",
+   "28.42Y"
+  ]
+ },
+ {
+  "id": "28.91Z",
+  "label": "Fabrication de machines pour la métallurgie",
+  "naf2025": [
+   "28.91Y"
+  ]
+ },
+ {
+  "id": "28.92Z",
+  "label": "Fabrication de machines pour l'extraction ou la construction",
+  "naf2025": [
+   "28.30Y",
+   "28.92Y"
+  ]
+ },
+ {
+  "id": "28.93Z",
+  "label": "Fabrication de machines pour l'industrie agro-alimentaire",
+  "naf2025": [
+   "28.93Y"
+  ]
+ },
+ {
+  "id": "28.94Z",
+  "label": "Fabrication de machines pour les industries textiles",
+  "naf2025": [
+   "28.94Y"
+  ]
+ },
+ {
+  "id": "28.95Z",
+  "label": "Fabrication de machines pour les industries du papier et du carton",
+  "naf2025": [
+   "28.95Y",
+   "28.97Y"
+  ]
+ },
+ {
+  "id": "28.96Z",
+  "label": "Fabrication de machines pour le travail du caoutchouc ou des plastiques",
+  "naf2025": [
+   "28.96Y",
+   "28.97Y"
+  ]
+ },
+ {
+  "id": "28.99A",
+  "label": "Fabrication de machines d'imprimerie",
+  "naf2025": [
+   "28.99Y"
+  ]
+ },
+ {
+  "id": "28.99B",
+  "label": "Fabrication d'autres machines spécialisées",
+  "naf2025": [
+   "28.97Y",
+   "28.99Y"
+  ]
+ },
+ {
+  "id": "29.10Z",
+  "label": "Construction de véhicules automobiles",
+  "naf2025": [
+   "29.10Y"
+  ]
+ },
+ {
+  "id": "29.20Z",
+  "label": "Fabrication de carrosseries et remorques",
+  "naf2025": [
+   "29.20Y"
+  ]
+ },
+ {
+  "id": "29.31Z",
+  "label": "Fabrication d'équipements électriques et électroniques automobiles",
+  "naf2025": [
+   "29.31Y"
+  ]
+ },
+ {
+  "id": "29.32Z",
+  "label": "Fabrication d'autres équipements automobiles",
+  "naf2025": [
+   "29.32Y"
+  ]
+ },
+ {
+  "id": "30.11Z",
+  "label": "Construction de navires et de structures flottantes",
+  "naf2025": [
+   "30.11Y",
+   "30.13Y"
+  ]
+ },
+ {
+  "id": "30.12Z",
+  "label": "Construction de bateaux de plaisance",
+  "naf2025": [
+   "30.12Y"
+  ]
+ },
+ {
+  "id": "30.20Z",
+  "label": "Construction de locomotives et d'autre matériel ferroviaire roulant",
+  "naf2025": [
+   "30.20Y"
+  ]
+ },
+ {
+  "id": "30.30Z",
+  "label": "Construction aéronautique et spatiale",
+  "naf2025": [
+   "30.31Y",
+   "30.32Y"
+  ]
+ },
+ {
+  "id": "30.40Z",
+  "label": "Construction de véhicules militaires de combat",
+  "naf2025": [
+   "30.40Y"
+  ]
+ },
+ {
+  "id": "30.91Z",
+  "label": "Fabrication de motocycles",
+  "naf2025": [
+   "30.91Y",
+   "30.92Y"
+  ]
+ },
+ {
+  "id": "30.92Z",
+  "label": "Fabrication de bicyclettes et de véhicules pour invalides",
+  "naf2025": [
+   "30.92Y"
+  ]
+ },
+ {
+  "id": "30.99Z",
+  "label": "Fabrication d’autres équipements de transport n.c.a.",
+  "naf2025": [
+   "30.99Y"
+  ]
+ },
+ {
+  "id": "31.01Z",
+  "label": "Fabrication de meubles de bureau et de magasin",
+  "naf2025": [
+   "31.00G",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "31.02Z",
+  "label": "Fabrication de meubles de cuisine",
+  "naf2025": [
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "31.03Z",
+  "label": "Fabrication de matelas",
+  "naf2025": [
+   "31.00J"
+  ]
+ },
+ {
+  "id": "31.09A",
+  "label": "Fabrication de sièges d'ameublement d'intérieur",
+  "naf2025": [
+   "31.00G",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "31.09B",
+  "label": "Fabrication d’autres meubles et industries connexes de l’ameublement",
+  "naf2025": [
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ]
+ },
+ {
+  "id": "32.11Z",
+  "label": "Frappe de monnaie",
+  "naf2025": [
+   "32.11Y"
+  ]
+ },
+ {
+  "id": "32.12Z",
+  "label": "Fabrication d’articles de joaillerie et bijouterie",
+  "naf2025": [
+   "32.12Y"
+  ]
+ },
+ {
+  "id": "32.13Z",
+  "label": "Fabrication d’articles de bijouterie fantaisie et articles similaires",
+  "naf2025": [
+   "32.13Y"
+  ]
+ },
+ {
+  "id": "32.20Z",
+  "label": "Fabrication d'instruments de musique",
+  "naf2025": [
+   "32.20Y"
+  ]
+ },
+ {
+  "id": "32.30Z",
+  "label": "Fabrication d'articles de sport",
+  "naf2025": [
+   "32.30Y",
+   "32.99Y"
+  ]
+ },
+ {
+  "id": "32.40Z",
+  "label": "Fabrication de jeux et jouets",
+  "naf2025": [
+   "32.40Y"
+  ]
+ },
+ {
+  "id": "32.50A",
+  "label": "Fabrication de matériel médico-chirurgical et dentaire",
+  "naf2025": [
+   "20.59Y",
+   "26.60Y",
+   "32.50Y"
+  ]
+ },
+ {
+  "id": "32.50B",
+  "label": "Fabrication de lunettes",
+  "naf2025": [
+   "32.50Y"
+  ]
+ },
+ {
+  "id": "32.91Z",
+  "label": "Fabrication d’articles de brosserie",
+  "naf2025": [
+   "32.91Y"
+  ]
+ },
+ {
+  "id": "32.99Z",
+  "label": "Autres activités manufacturières n.c.a.",
+  "naf2025": [
+   "32.50Y",
+   "32.99Y"
+  ]
+ },
+ {
+  "id": "33.11Z",
+  "label": "Réparation d'ouvrages en métaux",
+  "naf2025": [
+   "03.30Y",
+   "33.11Y",
+   "33.17Y",
+   "33.18H"
+  ]
+ },
+ {
+  "id": "33.12Z",
+  "label": "Réparation de machines et équipements mécaniques",
+  "naf2025": [
+   "33.12Y",
+   "33.15Y",
+   "33.18G",
+   "33.18H"
+  ]
+ },
+ {
+  "id": "33.13Z",
+  "label": "Réparation de matériels électroniques et optiques",
+  "naf2025": [
+   "33.13Y"
+  ]
+ },
+ {
+  "id": "33.14Z",
+  "label": "Réparation d'équipements électriques",
+  "naf2025": [
+   "33.14Y"
+  ]
+ },
+ {
+  "id": "33.15Z",
+  "label": "Réparation et maintenance navale",
+  "naf2025": [
+   "33.15Y",
+   "33.18H"
+  ]
+ },
+ {
+  "id": "33.16Z",
+  "label": "Réparation et maintenance d'aéronefs et d'engins spatiaux",
+  "naf2025": [
+   "33.16Y",
+   "33.18G"
+  ]
+ },
+ {
+  "id": "33.17Z",
+  "label": "Réparation et maintenance d'autres équipements de transport",
+  "naf2025": [
+   "33.17Y"
+  ]
+ },
+ {
+  "id": "33.19Z",
+  "label": "Réparation d'autres équipements",
+  "naf2025": [
+   "33.19Y",
+   "91.30Y"
+  ]
+ },
+ {
+  "id": "33.20A",
+  "label": "Installation de structures métalliques, chaudronnées et de tuyauterie",
+  "naf2025": [
+   "33.20Y"
+  ]
+ },
+ {
+  "id": "33.20B",
+  "label": "Installation de machines et équipements mécaniques",
+  "naf2025": [
+   "33.20Y"
+  ]
+ },
+ {
+  "id": "33.20C",
+  "label": "Conception d'ensemble et assemblage sur site industriel d'équipements de contrôle des processus industriels",
+  "naf2025": [
+   "33.20Y"
+  ]
+ },
+ {
+  "id": "33.20D",
+  "label": "Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres matériels",
+  "naf2025": [
+   "33.20Y"
+  ]
+ },
+ {
+  "id": "35.11Z",
+  "label": "Production d'électricité",
+  "naf2025": [
+   "35.11Y",
+   "35.12Y",
+   "35.16Y"
+  ]
+ },
+ {
+  "id": "35.12Z",
+  "label": "Transport d'électricité",
+  "naf2025": [
+   "35.13Y"
+  ]
+ },
+ {
+  "id": "35.13Z",
+  "label": "Distribution d'électricité",
+  "naf2025": [
+   "35.14Y"
+  ]
+ },
+ {
+  "id": "35.14Z",
+  "label": "Commerce d'électricité",
+  "naf2025": [
+   "35.15G",
+   "35.15H",
+   "35.40Y"
+  ]
+ },
+ {
+  "id": "35.21Z",
+  "label": "Production de combustibles gazeux",
+  "naf2025": [
+   "35.21Y"
+  ]
+ },
+ {
+  "id": "35.22Z",
+  "label": "Distribution de combustibles gazeux par conduites",
+  "naf2025": [
+   "35.22Y"
+  ]
+ },
+ {
+  "id": "35.23Z",
+  "label": "Commerce de combustibles gazeux par conduites",
+  "naf2025": [
+   "35.23Y",
+   "35.40Y"
+  ]
+ },
+ {
+  "id": "35.30Z",
+  "label": "Production et distribution de vapeur et d'air conditionné",
+  "naf2025": [
+   "35.30Y"
+  ]
+ },
+ {
+  "id": "36.00Z",
+  "label": "Captage, traitement et distribution d'eau",
+  "naf2025": [
+   "36.00Y"
+  ]
+ },
+ {
+  "id": "37.00Z",
+  "label": "Collecte et traitement des eaux usées",
+  "naf2025": [
+   "37.00Y"
+  ]
+ },
+ {
+  "id": "38.11Z",
+  "label": "Collecte des déchets non dangereux",
+  "naf2025": [
+   "38.11Y"
+  ]
+ },
+ {
+  "id": "38.12Z",
+  "label": "Collecte des déchets dangereux",
+  "naf2025": [
+   "38.12Y"
+  ]
+ },
+ {
+  "id": "38.21Z",
+  "label": "Traitement et élimination des déchets non dangereux",
+  "naf2025": [
+   "38.21Y",
+   "38.22Y",
+   "38.23Y",
+   "38.31Y",
+   "38.32Y",
+   "38.33Y"
+  ]
+ },
+ {
+  "id": "38.22Z",
+  "label": "Traitement et élimination des déchets dangereux",
+  "naf2025": [
+   "38.22Y",
+   "38.23Y",
+   "38.31Y",
+   "38.32Y",
+   "38.33Y"
+  ]
+ },
+ {
+  "id": "38.31Z",
+  "label": "Démantèlement d'épaves",
+  "naf2025": [
+   "38.21Y"
+  ]
+ },
+ {
+  "id": "38.32Z",
+  "label": "Récupération de déchets triés",
+  "naf2025": [
+   "20.16Y",
+   "38.21Y"
+  ]
+ },
+ {
+  "id": "39.00Z",
+  "label": "Dépollution et autres services de gestion des déchets",
+  "naf2025": [
+   "39.00Y"
+  ]
+ },
+ {
+  "id": "41.10A",
+  "label": "Promotion immobilière de logements",
+  "naf2025": [
+   "68.12Y"
+  ]
+ },
+ {
+  "id": "41.10B",
+  "label": "Promotion immobilière de bureaux",
+  "naf2025": [
+   "68.12Y"
+  ]
+ },
+ {
+  "id": "41.10C",
+  "label": "Promotion immobilière d'autres bâtiments",
+  "naf2025": [
+   "68.12Y"
+  ]
+ },
+ {
+  "id": "41.10D",
+  "label": "Supports juridiques de programmes",
+  "naf2025": [
+   "68.32G"
+  ]
+ },
+ {
+  "id": "41.20A",
+  "label": "Construction de maisons individuelles",
+  "naf2025": [
+   "41.00G",
+   "43.99H"
+  ]
+ },
+ {
+  "id": "41.20B",
+  "label": "Construction d'autres bâtiments",
+  "naf2025": [
+   "41.00H",
+   "43.99H"
+  ]
+ },
+ {
+  "id": "42.11Z",
+  "label": "Construction de routes et autoroutes",
+  "naf2025": [
+   "42.11Y",
+   "43.50Y"
+  ]
+ },
+ {
+  "id": "42.12Z",
+  "label": "Construction de voies ferrées de surface et souterraines",
+  "naf2025": [
+   "42.12Y"
+  ]
+ },
+ {
+  "id": "42.13A",
+  "label": "Construction d'ouvrages d'art",
+  "naf2025": [
+   "42.13G"
+  ]
+ },
+ {
+  "id": "42.13B",
+  "label": "Construction et entretien de tunnels",
+  "naf2025": [
+   "42.13H"
+  ]
+ },
+ {
+  "id": "42.21Z",
+  "label": "Construction de réseaux pour fluides",
+  "naf2025": [
+   "42.21Y"
+  ]
+ },
+ {
+  "id": "42.22Z",
+  "label": "Construction de réseaux électriques et de télécommunications",
+  "naf2025": [
+   "42.22Y"
+  ]
+ },
+ {
+  "id": "42.91Z",
+  "label": "Construction d'ouvrages maritimes et fluviaux",
+  "naf2025": [
+   "42.91Y"
+  ]
+ },
+ {
+  "id": "42.99Z",
+  "label": "Construction d'autres ouvrages de génie civil n.c.a.",
+  "naf2025": [
+   "42.99Y",
+   "68.12Y"
+  ]
+ },
+ {
+  "id": "43.11Z",
+  "label": "Travaux de démolition",
+  "naf2025": [
+   "43.11Y"
+  ]
+ },
+ {
+  "id": "43.12A",
+  "label": "Travaux de terrassement courants et travaux préparatoires",
+  "naf2025": [
+   "43.12G"
+  ]
+ },
+ {
+  "id": "43.12B",
+  "label": "Travaux de terrassement spécialisés ou de grande masse",
+  "naf2025": [
+   "43.12H"
+  ]
+ },
+ {
+  "id": "43.13Z",
+  "label": "Forages et sondages",
+  "naf2025": [
+   "43.13Y"
+  ]
+ },
+ {
+  "id": "43.21A",
+  "label": "Travaux d'installation électrique dans tous locaux",
+  "naf2025": [
+   "43.21G"
+  ]
+ },
+ {
+  "id": "43.21B",
+  "label": "Travaux d'installation électrique sur la voie publique",
+  "naf2025": [
+   "43.21H"
+  ]
+ },
+ {
+  "id": "43.22A",
+  "label": "Travaux d'installation d'eau et de gaz en tous locaux",
+  "naf2025": [
+   "43.22G"
+  ]
+ },
+ {
+  "id": "43.22B",
+  "label": "Travaux d'installation d'équipements thermiques et de climatisation",
+  "naf2025": [
+   "43.22H"
+  ]
+ },
+ {
+  "id": "43.29A",
+  "label": "Travaux d'isolation",
+  "naf2025": [
+   "43.23Y"
+  ]
+ },
+ {
+  "id": "43.29B",
+  "label": "Autres travaux d'installation n.c.a.",
+  "naf2025": [
+   "43.24Y"
+  ]
+ },
+ {
+  "id": "43.31Z",
+  "label": "Travaux de plâtrerie",
+  "naf2025": [
+   "43.31Y"
+  ]
+ },
+ {
+  "id": "43.32A",
+  "label": "Travaux de menuiserie bois et PVC",
+  "naf2025": [
+   "43.32G"
+  ]
+ },
+ {
+  "id": "43.32B",
+  "label": "Travaux de menuiserie métallique et serrurerie",
+  "naf2025": [
+   "43.24Y",
+   "43.32H"
+  ]
+ },
+ {
+  "id": "43.32C",
+  "label": "Agencement de lieux de vente",
+  "naf2025": [
+   "43.32G",
+   "43.32H"
+  ]
+ },
+ {
+  "id": "43.33Z",
+  "label": "Travaux de revêtement des sols et des murs",
+  "naf2025": [
+   "43.33Y"
+  ]
+ },
+ {
+  "id": "43.34Z",
+  "label": "Travaux de peinture et vitrerie",
+  "naf2025": [
+   "43.34G",
+   "43.34H"
+  ]
+ },
+ {
+  "id": "43.39Z",
+  "label": "Autres travaux de finition",
+  "naf2025": [
+   "43.23Y",
+   "43.31Y",
+   "43.32G",
+   "43.32H",
+   "43.33Y",
+   "43.34G",
+   "43.34H",
+   "43.35Y",
+   "81.22Y"
+  ]
+ },
+ {
+  "id": "43.91A",
+  "label": "Travaux de charpente",
+  "naf2025": [
+   "43.41G"
+  ]
+ },
+ {
+  "id": "43.91B",
+  "label": "Travaux de couverture par éléments",
+  "naf2025": [
+   "43.41H"
+  ]
+ },
+ {
+  "id": "43.99A",
+  "label": "Travaux d'étanchéification",
+  "naf2025": [
+   "43.23Y",
+   "43.41J",
+   "43.42J"
+  ]
+ },
+ {
+  "id": "43.99B",
+  "label": "Travaux de montage de structures métalliques",
+  "naf2025": [
+   "43.35Y",
+   "43.42G",
+   "43.50Y",
+   "43.99H"
+  ]
+ },
+ {
+  "id": "43.99C",
+  "label": "Travaux de maçonnerie générale et gros œuvre de bâtiment",
+  "naf2025": [
+   "43.91Y",
+   "43.99H"
+  ]
+ },
+ {
+  "id": "43.99D",
+  "label": "Autres travaux spécialisés de construction",
+  "naf2025": [
+   "42.99Y",
+   "43.22H",
+   "43.42H",
+   "43.42J",
+   "43.50Y",
+   "43.99H",
+   "81.22Y"
+  ]
+ },
+ {
+  "id": "43.99E",
+  "label": "Location avec opérateur de matériel de construction",
+  "naf2025": [
+   "43.99G"
+  ]
+ },
+ {
+  "id": "45.11Z",
+  "label": "Commerce de voitures et de véhicules automobiles légers",
+  "naf2025": [
+   "46.18Y",
+   "46.71G",
+   "47.81Y",
+   "47.92G"
+  ]
+ },
+ {
+  "id": "45.19Z",
+  "label": "Commerce d'autres véhicules automobiles",
+  "naf2025": [
+   "46.18Y",
+   "46.71H",
+   "47.81Y",
+   "47.92G"
+  ]
+ },
+ {
+  "id": "45.20A",
+  "label": "Entretien et réparation de véhicules automobiles légers",
+  "naf2025": [
+   "95.31G",
+   "95.40Y"
+  ]
+ },
+ {
+  "id": "45.20B",
+  "label": "Entretien et réparation d'autres véhicules automobiles",
+  "naf2025": [
+   "95.31H",
+   "95.40Y"
+  ]
+ },
+ {
+  "id": "45.31Z",
+  "label": "Commerce de gros d'équipements automobiles",
+  "naf2025": [
+   "46.18Y",
+   "46.72Y"
+  ]
+ },
+ {
+  "id": "45.32Z",
+  "label": "Commerce de détail d'équipements automobiles",
+  "naf2025": [
+   "47.82Y",
+   "47.92G"
+  ]
+ },
+ {
+  "id": "45.40Z",
+  "label": "Commerce et réparation de motocycles",
+  "naf2025": [
+   "46.18Y",
+   "46.49Y",
+   "46.73Y",
+   "47.63Y",
+   "47.83Y",
+   "47.92G",
+   "95.29G",
+   "95.32Y",
+   "95.40Y"
+  ]
+ },
+ {
+  "id": "46.11Z",
+  "label": "Intermédiaires du commerce en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",
+  "naf2025": [
+   "46.11Y"
+  ]
+ },
+ {
+  "id": "46.12A",
+  "label": "Centrales d'achat de carburant",
+  "naf2025": [
+   "46.12Y"
+  ]
+ },
+ {
+  "id": "46.12B",
+  "label": "Autres intermédiaires du commerce en combustibles, métaux, minéraux et produits chimiques",
+  "naf2025": [
+   "46.12Y"
+  ]
+ },
+ {
+  "id": "46.13Z",
+  "label": "Intermédiaires du commerce en bois et matériaux de construction",
+  "naf2025": [
+   "46.13Y"
+  ]
+ },
+ {
+  "id": "46.14Z",
+  "label": "Intermédiaires du commerce en machines, équipements industriels, navires et avions",
+  "naf2025": [
+   "46.14Y"
+  ]
+ },
+ {
+  "id": "46.15Z",
+  "label": "Intermédiaires du commerce en meubles, articles de ménage et quincaillerie",
+  "naf2025": [
+   "46.15Y"
+  ]
+ },
+ {
+  "id": "46.16Z",
+  "label": "Intermédiaires du commerce en textiles, habillement, fourrures, chaussures et articles en cuir",
+  "naf2025": [
+   "46.16Y"
+  ]
+ },
+ {
+  "id": "46.17A",
+  "label": "Centrales d'achat alimentaires",
+  "naf2025": [
+   "46.17G"
+  ]
+ },
+ {
+  "id": "46.17B",
+  "label": "Autres intermédiaires du commerce en denrées, boissons et tabac",
+  "naf2025": [
+   "46.17H"
+  ]
+ },
+ {
+  "id": "46.18Z",
+  "label": "Intermédiaires spécialisés dans le commerce d'autres produits spécifiques",
+  "naf2025": [
+   "46.18Y"
+  ]
+ },
+ {
+  "id": "46.19A",
+  "label": "Centrales d'achat non alimentaires",
+  "naf2025": [
+   "46.19G"
+  ]
+ },
+ {
+  "id": "46.19B",
+  "label": "Autres intermédiaires du commerce en produits divers",
+  "naf2025": [
+   "46.19H"
+  ]
+ },
+ {
+  "id": "46.21Z",
+  "label": "Commerce de gros (commerce interentreprises) de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",
+  "naf2025": [
+   "46.21Y"
+  ]
+ },
+ {
+  "id": "46.22Z",
+  "label": "Commerce de gros (commerce interentreprises) de fleurs et plantes",
+  "naf2025": [
+   "46.22Y"
+  ]
+ },
+ {
+  "id": "46.23Z",
+  "label": "Commerce de gros (commerce interentreprises) d'animaux vivants",
+  "naf2025": [
+   "46.23Y"
+  ]
+ },
+ {
+  "id": "46.24Z",
+  "label": "Commerce de gros (commerce interentreprises) de cuirs et peaux",
+  "naf2025": [
+   "46.24Y"
+  ]
+ },
+ {
+  "id": "46.31Z",
+  "label": "Commerce de gros (commerce interentreprises) de fruits et légumes",
+  "naf2025": [
+   "46.31Y"
+  ]
+ },
+ {
+  "id": "46.32A",
+  "label": "Commerce de gros (commerce interentreprises) de viandes de boucherie",
+  "naf2025": [
+   "46.32G"
+  ]
+ },
+ {
+  "id": "46.32B",
+  "label": "Commerce de gros (commerce interentreprises) de produits à base de viande",
+  "naf2025": [
+   "46.32G"
+  ]
+ },
+ {
+  "id": "46.32C",
+  "label": "Commerce de gros (commerce interentreprises) de volailles et gibier",
+  "naf2025": [
+   "46.32G"
+  ]
+ },
+ {
+  "id": "46.33Z",
+  "label": "Commerce de gros (commerce interentreprises) de produits laitiers, œufs, huiles et matières grasses comestibles",
+  "naf2025": [
+   "46.33Y"
+  ]
+ },
+ {
+  "id": "46.34Z",
+  "label": "Commerce de gros (commerce interentreprises) de boissons",
+  "naf2025": [
+   "46.34Y"
+  ]
+ },
+ {
+  "id": "46.35Z",
+  "label": "Commerce de gros (commerce interentreprises) de produits à base de tabac",
+  "naf2025": [
+   "46.35Y"
+  ]
+ },
+ {
+  "id": "46.36Z",
+  "label": "Commerce de gros (commerce interentreprises) de sucre, chocolat et confiserie",
+  "naf2025": [
+   "46.33Y",
+   "46.36Y"
+  ]
+ },
+ {
+  "id": "46.37Z",
+  "label": "Commerce de gros (commerce interentreprises) de café, thé, cacao et épices",
+  "naf2025": [
+   "46.37Y"
+  ]
+ },
+ {
+  "id": "46.38A",
+  "label": "Commerce de gros (commerce interentreprises) de poissons, crustacés et mollusques",
+  "naf2025": [
+   "46.32H"
+  ]
+ },
+ {
+  "id": "46.38B",
+  "label": "Commerce de gros (commerce interentreprises) alimentaire spécialisé divers",
+  "naf2025": [
+   "46.38Y"
+  ]
+ },
+ {
+  "id": "46.39A",
+  "label": "Commerce de gros (commerce interentreprises) de produits surgelés",
+  "naf2025": [
+   "46.39Y"
+  ]
+ },
+ {
+  "id": "46.39B",
+  "label": "Commerce de gros (commerce interentreprises) alimentaire non spécialisé",
+  "naf2025": [
+   "46.39Y"
+  ]
+ },
+ {
+  "id": "46.41Z",
+  "label": "Commerce de gros (commerce interentreprises) de textiles",
+  "naf2025": [
+   "46.41Y"
+  ]
+ },
+ {
+  "id": "46.42Z",
+  "label": "Commerce de gros (commerce interentreprises) d'habillement et de chaussures",
+  "naf2025": [
+   "46.42Y"
+  ]
+ },
+ {
+  "id": "46.43Z",
+  "label": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+  "naf2025": [
+   "46.43G",
+   "46.43H",
+   "46.49Y",
+   "46.64G"
+  ]
+ },
+ {
+  "id": "46.44Z",
+  "label": "Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretien",
+  "naf2025": [
+   "46.44Y"
+  ]
+ },
+ {
+  "id": "46.45Z",
+  "label": "Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté",
+  "naf2025": [
+   "46.45Y"
+  ]
+ },
+ {
+  "id": "46.46Z",
+  "label": "Commerce de gros (commerce interentreprises) de produits pharmaceutiques",
+  "naf2025": [
+   "46.46Y"
+  ]
+ },
+ {
+  "id": "46.47Z",
+  "label": "Commerce de gros (commerce interentreprises) de meubles, de tapis et d'appareils d'éclairage",
+  "naf2025": [
+   "46.47Y"
+  ]
+ },
+ {
+  "id": "46.48Z",
+  "label": "Commerce de gros (commerce interentreprises) d'articles d'horlogerie et de bijouterie",
+  "naf2025": [
+   "46.48Y"
+  ]
+ },
+ {
+  "id": "46.49Z",
+  "label": "Commerce de gros (commerce interentreprises) d'autres biens domestiques",
+  "naf2025": [
+   "46.49Y"
+  ]
+ },
+ {
+  "id": "46.51Z",
+  "label": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+  "naf2025": [
+   "46.50Y"
+  ]
+ },
+ {
+  "id": "46.52Z",
+  "label": "Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques et de télécommunication",
+  "naf2025": [
+   "46.50Y"
+  ]
+ },
+ {
+  "id": "46.61Z",
+  "label": "Commerce de gros (commerce interentreprises) de matériel agricole",
+  "naf2025": [
+   "46.61Y"
+  ]
+ },
+ {
+  "id": "46.62Z",
+  "label": "Commerce de gros (commerce interentreprises) de machines-outils",
+  "naf2025": [
+   "46.62Y"
+  ]
+ },
+ {
+  "id": "46.63Z",
+  "label": "Commerce de gros (commerce interentreprises) de machines pour l'extraction, la construction et le génie civil",
+  "naf2025": [
+   "46.63Y"
+  ]
+ },
+ {
+  "id": "46.64Z",
+  "label": "Commerce de gros (commerce interentreprises) de machines pour l'industrie textile et l'habillement",
+  "naf2025": [
+   "46.64J"
+  ]
+ },
+ {
+  "id": "46.65Z",
+  "label": "Commerce de gros (commerce interentreprises) de mobilier de bureau",
+  "naf2025": [
+   "46.47Y"
+  ]
+ },
+ {
+  "id": "46.66Z",
+  "label": "Commerce de gros (commerce interentreprises) d'autres machines et équipements de bureau",
+  "naf2025": [
+   "46.50Y"
+  ]
+ },
+ {
+  "id": "46.69A",
+  "label": "Commerce de gros (commerce interentreprises) de matériel électrique",
+  "naf2025": [
+   "46.64G"
+  ]
+ },
+ {
+  "id": "46.69B",
+  "label": "Commerce de gros (commerce interentreprises) de fournitures et équipements industriels divers",
+  "naf2025": [
+   "46.64H",
+   "46.64J"
+  ]
+ },
+ {
+  "id": "46.69C",
+  "label": "Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le commerce et les services",
+  "naf2025": [
+   "46.64K"
+  ]
+ },
+ {
+  "id": "46.71Z",
+  "label": "Commerce de gros (commerce interentreprises) de combustibles et de produits annexes",
+  "naf2025": [
+   "46.81Y"
+  ]
+ },
+ {
+  "id": "46.72Z",
+  "label": "Commerce de gros (commerce interentreprises) de minerais et métaux",
+  "naf2025": [
+   "46.82Y"
+  ]
+ },
+ {
+  "id": "46.73A",
+  "label": "Commerce de gros (commerce interentreprises) de bois et de matériaux de construction",
+  "naf2025": [
+   "46.83G"
+  ]
+ },
+ {
+  "id": "46.73B",
+  "label": "Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de décoration",
+  "naf2025": [
+   "46.83H",
+   "46.83J"
+  ]
+ },
+ {
+  "id": "46.74A",
+  "label": "Commerce de gros (commerce interentreprises) de quincaillerie",
+  "naf2025": [
+   "46.84G"
+  ]
+ },
+ {
+  "id": "46.74B",
+  "label": "Commerce de gros (commerce interentreprises) de fournitures pour la plomberie et le chauffage",
+  "naf2025": [
+   "46.84G",
+   "46.84H"
+  ]
+ },
+ {
+  "id": "46.75Z",
+  "label": "Commerce de gros (commerce interentreprises) de produits chimiques",
+  "naf2025": [
+   "46.85Y"
+  ]
+ },
+ {
+  "id": "46.76Z",
+  "label": "Commerce de gros (commerce interentreprises) d'autres produits intermédiaires",
+  "naf2025": [
+   "46.86Y"
+  ]
+ },
+ {
+  "id": "46.77Z",
+  "label": "Commerce de gros (commerce interentreprises) de déchets et débris",
+  "naf2025": [
+   "46.87Y"
+  ]
+ },
+ {
+  "id": "46.90Z",
+  "label": "Commerce de gros (commerce interentreprises) non spécialisé",
+  "naf2025": [
+   "46.90Y"
+  ]
+ },
+ {
+  "id": "47.11A",
+  "label": "Commerce de détail de produits surgelés",
+  "naf2025": [
+   "47.11H",
+   "47.11J",
+   "47.11K",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.11B",
+  "label": "Commerce d'alimentation générale",
+  "naf2025": [
+   "47.11G",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.11C",
+  "label": "Supérettes",
+  "naf2025": [
+   "47.11H",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.11D",
+  "label": "Supermarchés",
+  "naf2025": [
+   "47.11J",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.11E",
+  "label": "Magasins multi-commerces",
+  "naf2025": [
+   "47.11J",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.11F",
+  "label": "Hypermarchés",
+  "naf2025": [
+   "47.11K",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.19A",
+  "label": "Grands magasins",
+  "naf2025": [
+   "47.12G",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.19B",
+  "label": "Autres commerces de détail en magasin non spécialisé",
+  "naf2025": [
+   "47.12H",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.21Z",
+  "label": "Commerce de détail de fruits et légumes en magasin spécialisé",
+  "naf2025": [
+   "47.21Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.22Z",
+  "label": "Commerce de détail de viandes et de produits à base de viande en magasin spécialisé",
+  "naf2025": [
+   "47.22Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.23Z",
+  "label": "Commerce de détail de poissons, crustacés et mollusques en magasin spécialisé",
+  "naf2025": [
+   "47.23Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.24Z",
+  "label": "Commerce de détail de pain, pâtisserie et confiserie en magasin spécialisé",
+  "naf2025": [
+   "47.24Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.25Z",
+  "label": "Commerce de détail de boissons en magasin spécialisé",
+  "naf2025": [
+   "47.25Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.26Z",
+  "label": "Commerce de détail de produits à base de tabac en magasin spécialisé",
+  "naf2025": [
+   "47.26Y",
+   "47.92H"
+  ]
+ },
+ {
+  "id": "47.29Z",
+  "label": "Autres commerces de détail alimentaires en magasin spécialisé",
+  "naf2025": [
+   "47.27G",
+   "47.27H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.30Z",
+  "label": "Commerce de détail de carburants en magasin spécialisé",
+  "naf2025": [
+   "47.30Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.41Z",
+  "label": "Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",
+  "naf2025": [
+   "47.40Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.42Z",
+  "label": "Commerce de détail de matériels de télécommunication en magasin spécialisé",
+  "naf2025": [
+   "47.40Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.43Z",
+  "label": "Commerce de détail de matériels audio et vidéo en magasin spécialisé",
+  "naf2025": [
+   "47.40Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.51Z",
+  "label": "Commerce de détail de textiles en magasin spécialisé",
+  "naf2025": [
+   "47.51Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.52A",
+  "label": "Commerce de détail de quincaillerie, peintures et verres en petites surfaces (moins de 400 m2)",
+  "naf2025": [
+   "47.52G",
+   "47.53Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.52B",
+  "label": "Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m2et plus)",
+  "naf2025": [
+   "47.52H",
+   "47.53Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.53Z",
+  "label": "Commerce de détail de tapis, moquettes et revêtements de murs et de sols en magasin spécialisé",
+  "naf2025": [
+   "47.53Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.54Z",
+  "label": "Commerce de détail d'appareils électroménagers en magasin spécialisé",
+  "naf2025": [
+   "47.54Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.59A",
+  "label": "Commerce de détail de meubles",
+  "naf2025": [
+   "47.55G",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.59B",
+  "label": "Commerce de détail d'autres équipements du foyer",
+  "naf2025": [
+   "47.52G",
+   "47.52H",
+   "47.55H",
+   "47.69Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.61Z",
+  "label": "Commerce de détail de livres en magasin spécialisé",
+  "naf2025": [
+   "47.61Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.62Z",
+  "label": "Commerce de détail de journaux et papeterie en magasin spécialisé",
+  "naf2025": [
+   "47.62Y",
+   "47.92H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.63Z",
+  "label": "Commerce de détail d'enregistrements musicaux et vidéo en magasin spécialisé",
+  "naf2025": [
+   "47.69Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.64Z",
+  "label": "Commerce de détail d'articles de sport en magasin spécialisé",
+  "naf2025": [
+   "47.63Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.65Z",
+  "label": "Commerce de détail de jeux et jouets en magasin spécialisé",
+  "naf2025": [
+   "47.64Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.71Z",
+  "label": "Commerce de détail d'habillement en magasin spécialisé",
+  "naf2025": [
+   "47.71Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.72A",
+  "label": "Commerce de détail de la chaussure",
+  "naf2025": [
+   "47.72G",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.72B",
+  "label": "Commerce de détail de maroquinerie et d'articles de voyage",
+  "naf2025": [
+   "47.72H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.73Z",
+  "label": "Commerce de détail de produits pharmaceutiques en magasin spécialisé",
+  "naf2025": [
+   "47.73Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.74Z",
+  "label": "Commerce de détail d'articles médicaux et orthopédiques en magasin spécialisé",
+  "naf2025": [
+   "47.74H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.75Z",
+  "label": "Commerce de détail de parfumerie et de produits de beauté en magasin spécialisé",
+  "naf2025": [
+   "47.75Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.76Z",
+  "label": "Commerce de détail de fleurs, plantes, graines, engrais, animaux de compagnie et aliments pour ces animaux en magasin spécialisé",
+  "naf2025": [
+   "47.76Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.77Z",
+  "label": "Commerce de détail d'articles d'horlogerie et de bijouterie en magasin spécialisé",
+  "naf2025": [
+   "47.77Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.78A",
+  "label": "Commerces de détail d'optique",
+  "naf2025": [
+   "47.74G",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.78B",
+  "label": "Commerces de détail de charbons et combustibles",
+  "naf2025": [
+   "47.78G",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.78C",
+  "label": "Autres commerces de détail spécialisés divers",
+  "naf2025": [
+   "47.55H",
+   "47.63Y",
+   "47.69Y",
+   "47.78H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.79Z",
+  "label": "Commerce de détail de biens d'occasion en magasin",
+  "naf2025": [
+   "47.79G",
+   "47.79H",
+   "47.91Y",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.81Z",
+  "label": "Commerce de détail alimentaire sur éventaires et marchés",
+  "naf2025": [
+   "47.11L",
+   "47.21Y",
+   "47.22Y",
+   "47.23Y",
+   "47.24Y",
+   "47.25Y",
+   "47.26Y",
+   "47.27G",
+   "47.27H"
+  ]
+ },
+ {
+  "id": "47.82Z",
+  "label": "Commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés",
+  "naf2025": [
+   "47.51Y",
+   "47.71Y",
+   "47.72G",
+   "47.72H",
+   "47.79H"
+  ]
+ },
+ {
+  "id": "47.89Z",
+  "label": "Autres commerces de détail sur éventaires et marchés",
+  "naf2025": [
+   "47.12H",
+   "47.40Y",
+   "47.52H",
+   "47.53Y",
+   "47.54Y",
+   "47.55G",
+   "47.55H",
+   "47.61Y",
+   "47.62Y",
+   "47.63Y",
+   "47.64Y",
+   "47.69Y",
+   "47.74G",
+   "47.74H",
+   "47.75Y",
+   "47.76Y",
+   "47.77Y",
+   "47.78G",
+   "47.78H",
+   "47.79G",
+   "47.79H"
+  ]
+ },
+ {
+  "id": "47.91A",
+  "label": "Vente à distance sur catalogue général",
+  "naf2025": [
+   "47.11L",
+   "47.12H",
+   "47.91Y"
+  ]
+ },
+ {
+  "id": "47.91B",
+  "label": "Vente à distance sur catalogue spécialisé",
+  "naf2025": [
+   "47.21Y",
+   "47.22Y",
+   "47.23Y",
+   "47.24Y",
+   "47.25Y",
+   "47.26Y",
+   "47.27G",
+   "47.27H",
+   "47.40Y",
+   "47.51Y",
+   "47.52H",
+   "47.53Y",
+   "47.54Y",
+   "47.55G",
+   "47.55H",
+   "47.61Y",
+   "47.62Y",
+   "47.63Y",
+   "47.64Y",
+   "47.69Y",
+   "47.71Y",
+   "47.72G",
+   "47.72H",
+   "47.73Y",
+   "47.74G",
+   "47.74H",
+   "47.75Y",
+   "47.76Y",
+   "47.77Y",
+   "47.78G",
+   "47.78H",
+   "47.79G",
+   "47.79H",
+   "47.92G",
+   "47.92H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.99A",
+  "label": "Vente à domicile",
+  "naf2025": [
+   "47.11L",
+   "47.12H",
+   "47.21Y",
+   "47.22Y",
+   "47.23Y",
+   "47.24Y",
+   "47.25Y",
+   "47.26Y",
+   "47.27G",
+   "47.27H",
+   "47.40Y",
+   "47.51Y",
+   "47.52H",
+   "47.53Y",
+   "47.54Y",
+   "47.55G",
+   "47.55H",
+   "47.61Y",
+   "47.62Y",
+   "47.63Y",
+   "47.64Y",
+   "47.69Y",
+   "47.71Y",
+   "47.72G",
+   "47.72H",
+   "47.74G",
+   "47.74H",
+   "47.75Y",
+   "47.76Y",
+   "47.77Y",
+   "47.78G",
+   "47.78H",
+   "47.79G",
+   "47.79H",
+   "47.91Y",
+   "47.92G",
+   "47.92H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "47.99B",
+  "label": "Vente par automates et autres commerces de détail hors magasin, éventaires ou marchés n.c.a.",
+  "naf2025": [
+   "47.11L",
+   "47.12H",
+   "47.21Y",
+   "47.22Y",
+   "47.23Y",
+   "47.24Y",
+   "47.25Y",
+   "47.26Y",
+   "47.27G",
+   "47.27H",
+   "47.40Y",
+   "47.51Y",
+   "47.52H",
+   "47.53Y",
+   "47.54Y",
+   "47.55G",
+   "47.55H",
+   "47.61Y",
+   "47.62Y",
+   "47.63Y",
+   "47.64Y",
+   "47.69Y",
+   "47.71Y",
+   "47.72G",
+   "47.72H",
+   "47.74G",
+   "47.74H",
+   "47.75Y",
+   "47.76Y",
+   "47.77Y",
+   "47.78G",
+   "47.78H",
+   "47.79G",
+   "47.79H",
+   "47.91Y",
+   "47.92G",
+   "47.92H",
+   "47.92J"
+  ]
+ },
+ {
+  "id": "49.10Z",
+  "label": "Transport ferroviaire interurbain de voyageurs",
+  "naf2025": [
+   "49.11Y",
+   "49.12Y"
+  ]
+ },
+ {
+  "id": "49.20Z",
+  "label": "Transports ferroviaires de fret",
+  "naf2025": [
+   "49.20Y"
+  ]
+ },
+ {
+  "id": "49.31Z",
+  "label": "Transports urbains et suburbains de voyageurs",
+  "naf2025": [
+   "49.12Y",
+   "49.31G",
+   "49.34Y"
+  ]
+ },
+ {
+  "id": "49.32Z",
+  "label": "Transports de voyageurs par taxis",
+  "naf2025": [
+   "49.33G",
+   "49.33H",
+   "52.32Y"
+  ]
+ },
+ {
+  "id": "49.39A",
+  "label": "Transports routiers réguliers de voyageurs",
+  "naf2025": [
+   "49.31H"
+  ]
+ },
+ {
+  "id": "49.39B",
+  "label": "Autres transports routiers de voyageurs",
+  "naf2025": [
+   "49.32Y",
+   "49.39Y"
+  ]
+ },
+ {
+  "id": "49.39C",
+  "label": "Téléphériques et remontées mécaniques",
+  "naf2025": [
+   "49.34Y"
+  ]
+ },
+ {
+  "id": "49.41A",
+  "label": "Transports routiers de fret interurbains",
+  "naf2025": [
+   "49.41G"
+  ]
+ },
+ {
+  "id": "49.41B",
+  "label": "Transports routiers de fret de proximité",
+  "naf2025": [
+   "49.41H",
+   "52.24H",
+   "53.20G"
+  ]
+ },
+ {
+  "id": "49.41C",
+  "label": "Location de camions avec chauffeur",
+  "naf2025": [
+   "49.41J"
+  ]
+ },
+ {
+  "id": "49.42Z",
+  "label": "Services de déménagement",
+  "naf2025": [
+   "49.42Y"
+  ]
+ },
+ {
+  "id": "49.50Z",
+  "label": "Transports par conduites",
+  "naf2025": [
+   "49.50Y"
+  ]
+ },
+ {
+  "id": "50.10Z",
+  "label": "Transports maritimes et côtiers de passagers",
+  "naf2025": [
+   "50.10Y"
+  ]
+ },
+ {
+  "id": "50.20Z",
+  "label": "Transports maritimes et côtiers de fret",
+  "naf2025": [
+   "50.20Y"
+  ]
+ },
+ {
+  "id": "50.30Z",
+  "label": "Transports fluviaux de passagers",
+  "naf2025": [
+   "50.30Y"
+  ]
+ },
+ {
+  "id": "50.40Z",
+  "label": "Transports fluviaux de fret",
+  "naf2025": [
+   "50.40Y"
+  ]
+ },
+ {
+  "id": "51.10Z",
+  "label": "Transports aériens de passagers",
+  "naf2025": [
+   "51.10Y"
+  ]
+ },
+ {
+  "id": "51.21Z",
+  "label": "Transports aériens de fret",
+  "naf2025": [
+   "51.21Y"
+  ]
+ },
+ {
+  "id": "51.22Z",
+  "label": "Transports spatiaux",
+  "naf2025": [
+   "51.22Y"
+  ]
+ },
+ {
+  "id": "52.10A",
+  "label": "Entreposage et stockage frigorifique",
+  "naf2025": [
+   "10.51H",
+   "35.24Y",
+   "52.10G"
+  ]
+ },
+ {
+  "id": "52.10B",
+  "label": "Entreposage et stockage non frigorifique",
+  "naf2025": [
+   "35.24Y",
+   "52.10H",
+   "68.20H"
+  ]
+ },
+ {
+  "id": "52.21Z",
+  "label": "Services auxiliaires des transports terrestres",
+  "naf2025": [
+   "52.21Y"
+  ]
+ },
+ {
+  "id": "52.22Z",
+  "label": "Services auxiliaires des transports par eau",
+  "naf2025": [
+   "52.22Y",
+   "52.26Y"
+  ]
+ },
+ {
+  "id": "52.23Z",
+  "label": "Services auxiliaires des transports aériens",
+  "naf2025": [
+   "52.23Y"
+  ]
+ },
+ {
+  "id": "52.24A",
+  "label": "Manutention portuaire",
+  "naf2025": [
+   "52.24G"
+  ]
+ },
+ {
+  "id": "52.24B",
+  "label": "Manutention non portuaire",
+  "naf2025": [
+   "52.24H"
+  ]
+ },
+ {
+  "id": "52.29A",
+  "label": "Messagerie, fret express",
+  "naf2025": [
+   "49.41G",
+   "49.41H",
+   "52.25Y",
+   "52.31Y",
+   "53.20G"
+  ]
+ },
+ {
+  "id": "52.29B",
+  "label": "Affrètement et organisation des transports",
+  "naf2025": [
+   "49.20Y",
+   "49.41G",
+   "49.41H",
+   "49.41J",
+   "50.20Y",
+   "50.40Y",
+   "51.21Y",
+   "52.25Y",
+   "52.26Y",
+   "52.31Y",
+   "52.32Y"
+  ]
+ },
+ {
+  "id": "53.10Z",
+  "label": "Activités de poste dans le cadre d'une obligation de service universel",
+  "naf2025": [
+   "53.10Y"
+  ]
+ },
+ {
+  "id": "53.20Z",
+  "label": "Autres activités de poste et de courrier",
+  "naf2025": [
+   "53.20G",
+   "53.20H"
+  ]
+ },
+ {
+  "id": "55.10Z",
+  "label": "Hôtels et hébergement similaire",
+  "naf2025": [
+   "55.10Y"
+  ]
+ },
+ {
+  "id": "55.20Z",
+  "label": "Hébergement touristique et autre hébergement de courte durée",
+  "naf2025": [
+   "55.20Y"
+  ]
+ },
+ {
+  "id": "55.30Z",
+  "label": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+  "naf2025": [
+   "55.30Y"
+  ]
+ },
+ {
+  "id": "55.90Z",
+  "label": "Autres hébergements",
+  "naf2025": [
+   "55.90Y"
+  ]
+ },
+ {
+  "id": "56.10A",
+  "label": "Restauration traditionnelle",
+  "naf2025": [
+   "56.11G"
+  ]
+ },
+ {
+  "id": "56.10B",
+  "label": "Cafétérias et autres libres-services",
+  "naf2025": [
+   "56.11H"
+  ]
+ },
+ {
+  "id": "56.10C",
+  "label": "Restauration de type rapide",
+  "naf2025": [
+   "56.11J",
+   "56.12Y"
+  ]
+ },
+ {
+  "id": "56.21Z",
+  "label": "Services des traiteurs",
+  "naf2025": [
+   "56.21Y"
+  ]
+ },
+ {
+  "id": "56.29A",
+  "label": "Restauration collective sous contrat",
+  "naf2025": [
+   "56.22Y"
+  ]
+ },
+ {
+  "id": "56.29B",
+  "label": "Autres services de restauration n.c.a.",
+  "naf2025": [
+   "56.22Y"
+  ]
+ },
+ {
+  "id": "56.30Z",
+  "label": "Débits de boissons",
+  "naf2025": [
+   "56.30Y"
+  ]
+ },
+ {
+  "id": "58.11Z",
+  "label": "Édition de livres",
+  "naf2025": [
+   "58.11Y"
+  ]
+ },
+ {
+  "id": "58.12Z",
+  "label": "Édition de répertoires et de fichiers d'adresses",
+  "naf2025": [
+   "58.19Y"
+  ]
+ },
+ {
+  "id": "58.13Z",
+  "label": "Édition de journaux",
+  "naf2025": [
+   "58.12Y"
+  ]
+ },
+ {
+  "id": "58.14Z",
+  "label": "Édition de revues et périodiques",
+  "naf2025": [
+   "58.13Y"
+  ]
+ },
+ {
+  "id": "58.19Z",
+  "label": "Autres activités d'édition",
+  "naf2025": [
+   "58.19Y"
+  ]
+ },
+ {
+  "id": "58.21Z",
+  "label": "Édition de jeux électroniques",
+  "naf2025": [
+   "58.21Y"
+  ]
+ },
+ {
+  "id": "58.29A",
+  "label": "Édition de logiciels système et de réseau",
+  "naf2025": [
+   "58.29Y"
+  ]
+ },
+ {
+  "id": "58.29B",
+  "label": "Edition de logiciels outils de développement et de langages",
+  "naf2025": [
+   "58.29Y"
+  ]
+ },
+ {
+  "id": "58.29C",
+  "label": "Edition de logiciels applicatifs",
+  "naf2025": [
+   "58.29Y"
+  ]
+ },
+ {
+  "id": "59.11A",
+  "label": "Production de films et de programmes pour la télévision",
+  "naf2025": [
+   "59.11G",
+   "59.11K"
+  ]
+ },
+ {
+  "id": "59.11B",
+  "label": "Production de films institutionnels et publicitaires",
+  "naf2025": [
+   "59.11H",
+   "59.11K"
+  ]
+ },
+ {
+  "id": "59.11C",
+  "label": "Production de films pour le cinéma",
+  "naf2025": [
+   "59.11J",
+   "59.11K"
+  ]
+ },
+ {
+  "id": "59.12Z",
+  "label": "Post-production de films cinématographiques, de vidéo et de programmes de télévision",
+  "naf2025": [
+   "59.12Y"
+  ]
+ },
+ {
+  "id": "59.13A",
+  "label": "Distribution de films cinématographiques",
+  "naf2025": [
+   "59.13Y"
+  ]
+ },
+ {
+  "id": "59.13B",
+  "label": "Edition et distribution vidéo",
+  "naf2025": [
+   "59.13Y"
+  ]
+ },
+ {
+  "id": "59.14Z",
+  "label": "Projection de films cinématographiques",
+  "naf2025": [
+   "59.14Y"
+  ]
+ },
+ {
+  "id": "59.20Z",
+  "label": "Enregistrement sonore et édition musicale",
+  "naf2025": [
+   "59.20Y"
+  ]
+ },
+ {
+  "id": "60.10Z",
+  "label": "Édition et diffusion de programmes radio",
+  "naf2025": [
+   "60.10Y"
+  ]
+ },
+ {
+  "id": "60.20A",
+  "label": "Edition de chaînes généralistes",
+  "naf2025": [
+   "60.20G",
+   "60.20H"
+  ]
+ },
+ {
+  "id": "60.20B",
+  "label": "Edition de chaînes thématiques",
+  "naf2025": [
+   "60.20G",
+   "60.20H"
+  ]
+ },
+ {
+  "id": "61.10Z",
+  "label": "Télécommunications filaires",
+  "naf2025": [
+   "61.10Y"
+  ]
+ },
+ {
+  "id": "61.20Z",
+  "label": "Télécommunications sans fil",
+  "naf2025": [
+   "61.10Y",
+   "61.90Y"
+  ]
+ },
+ {
+  "id": "61.30Z",
+  "label": "Télécommunications par satellite",
+  "naf2025": [
+   "61.10Y"
+  ]
+ },
+ {
+  "id": "61.90Z",
+  "label": "Autres activités de télécommunication",
+  "naf2025": [
+   "61.20Y",
+   "61.90Y"
+  ]
+ },
+ {
+  "id": "62.01Z",
+  "label": "Programmation informatique",
+  "naf2025": [
+   "62.10Y"
+  ]
+ },
+ {
+  "id": "62.02A",
+  "label": "Conseil en systèmes et logiciels informatiques",
+  "naf2025": [
+   "62.20G"
+  ]
+ },
+ {
+  "id": "62.02B",
+  "label": "Tierce maintenance de systèmes et d’applications informatiques",
+  "naf2025": [
+   "62.20H"
+  ]
+ },
+ {
+  "id": "62.03Z",
+  "label": "Gestion d'installations informatiques",
+  "naf2025": [
+   "62.20H"
+  ]
+ },
+ {
+  "id": "62.09Z",
+  "label": "Autres activités informatiques",
+  "naf2025": [
+   "62.90Y"
+  ]
+ },
+ {
+  "id": "63.11Z",
+  "label": "Traitement de données, hébergement et activités connexes",
+  "naf2025": [
+   "60.20H",
+   "60.39Y",
+   "63.10Y"
+  ]
+ },
+ {
+  "id": "63.12Z",
+  "label": "Portails Internet",
+  "naf2025": [
+   "60.39Y",
+   "63.91Y"
+  ]
+ },
+ {
+  "id": "63.91Z",
+  "label": "Activités des agences de presse",
+  "naf2025": [
+   "60.31Y"
+  ]
+ },
+ {
+  "id": "63.99Z",
+  "label": "Autres services d'information n.c.a.",
+  "naf2025": [
+   "63.92Y"
+  ]
+ },
+ {
+  "id": "64.11Z",
+  "label": "Activités de banque centrale",
+  "naf2025": [
+   "64.11Y"
+  ]
+ },
+ {
+  "id": "64.19Z",
+  "label": "Autres intermédiations monétaires",
+  "naf2025": [
+   "64.19Y"
+  ]
+ },
+ {
+  "id": "64.20Z",
+  "label": "Activités des sociétés holding",
+  "naf2025": [
+   "64.21Y"
+  ]
+ },
+ {
+  "id": "64.30Z",
+  "label": "Fonds de placement et entités financières similaires",
+  "naf2025": [
+   "64.31Y",
+   "64.32Y"
+  ]
+ },
+ {
+  "id": "64.91Z",
+  "label": "Crédit-bail",
+  "naf2025": [
+   "64.91Y"
+  ]
+ },
+ {
+  "id": "64.92Z",
+  "label": "Autre distribution de crédit",
+  "naf2025": [
+   "64.22Y",
+   "64.92Y"
+  ]
+ },
+ {
+  "id": "64.99Z",
+  "label": "Autres activités des services financiers, hors assurance et caisses de retraite, n.c.a.",
+  "naf2025": [
+   "64.22Y",
+   "64.92Y",
+   "64.99Y"
+  ]
+ },
+ {
+  "id": "65.11Z",
+  "label": "Assurance vie",
+  "naf2025": [
+   "65.11Y"
+  ]
+ },
+ {
+  "id": "65.12Z",
+  "label": "Autres assurances",
+  "naf2025": [
+   "65.12Y"
+  ]
+ },
+ {
+  "id": "65.20Z",
+  "label": "Réassurance",
+  "naf2025": [
+   "65.20Y"
+  ]
+ },
+ {
+  "id": "65.30Z",
+  "label": "Caisses de retraite",
+  "naf2025": [
+   "65.30Y"
+  ]
+ },
+ {
+  "id": "66.11Z",
+  "label": "Administration de marchés financiers",
+  "naf2025": [
+   "66.11Y"
+  ]
+ },
+ {
+  "id": "66.12Z",
+  "label": "Courtage de valeurs mobilières et de marchandises",
+  "naf2025": [
+   "66.12Y"
+  ]
+ },
+ {
+  "id": "66.19A",
+  "label": "Supports juridiques de gestion de patrimoine mobilier",
+  "naf2025": [
+   "66.19G"
+  ]
+ },
+ {
+  "id": "66.19B",
+  "label": "Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a.",
+  "naf2025": [
+   "66.19H",
+   "66.30Y"
+  ]
+ },
+ {
+  "id": "66.21Z",
+  "label": "Évaluation des risques et dommages",
+  "naf2025": [
+   "66.21Y"
+  ]
+ },
+ {
+  "id": "66.22Z",
+  "label": "Activités des agents et courtiers d'assurances",
+  "naf2025": [
+   "66.22Y"
+  ]
+ },
+ {
+  "id": "66.29Z",
+  "label": "Autres activités auxiliaires d'assurance et de caisses de retraite",
+  "naf2025": [
+   "66.29Y"
+  ]
+ },
+ {
+  "id": "66.30Z",
+  "label": "Gestion de fonds",
+  "naf2025": [
+   "66.30Y"
+  ]
+ },
+ {
+  "id": "68.10Z",
+  "label": "Activités des marchands de biens immobiliers",
+  "naf2025": [
+   "68.11Y"
+  ]
+ },
+ {
+  "id": "68.20A",
+  "label": "Location de logements",
+  "naf2025": [
+   "55.90Y",
+   "68.20G"
+  ]
+ },
+ {
+  "id": "68.20B",
+  "label": "Location de terrains et d'autres biens immobiliers",
+  "naf2025": [
+   "68.20H"
+  ]
+ },
+ {
+  "id": "68.31Z",
+  "label": "Agences immobilières",
+  "naf2025": [
+   "68.31Y",
+   "68.32H"
+  ]
+ },
+ {
+  "id": "68.32A",
+  "label": "Administration d'immeubles et autres biens immobiliers",
+  "naf2025": [
+   "68.32H"
+  ]
+ },
+ {
+  "id": "68.32B",
+  "label": "Supports juridiques de gestion de patrimoine immobilier",
+  "naf2025": [
+   "68.32G"
+  ]
+ },
+ {
+  "id": "69.10Z",
+  "label": "Activités juridiques",
+  "naf2025": [
+   "69.10Y"
+  ]
+ },
+ {
+  "id": "69.20Z",
+  "label": "Activités comptables",
+  "naf2025": [
+   "69.20Y"
+  ]
+ },
+ {
+  "id": "70.10Z",
+  "label": "Activités des sièges sociaux",
+  "naf2025": [
+   "70.10Y"
+  ]
+ },
+ {
+  "id": "70.21Z",
+  "label": "Conseil en relations publiques et communication",
+  "naf2025": [
+   "73.30Y"
+  ]
+ },
+ {
+  "id": "70.22Z",
+  "label": "Conseil pour les affaires et autres conseils de gestion",
+  "naf2025": [
+   "70.20Y"
+  ]
+ },
+ {
+  "id": "71.11Z",
+  "label": "Activités d'architecture",
+  "naf2025": [
+   "71.11Y"
+  ]
+ },
+ {
+  "id": "71.12A",
+  "label": "Activité des géomètres",
+  "naf2025": [
+   "71.12Y"
+  ]
+ },
+ {
+  "id": "71.12B",
+  "label": "Ingénierie, études techniques",
+  "naf2025": [
+   "71.12Y"
+  ]
+ },
+ {
+  "id": "71.20A",
+  "label": "Contrôle technique automobile",
+  "naf2025": [
+   "71.20G"
+  ]
+ },
+ {
+  "id": "71.20B",
+  "label": "Analyses, essais et inspections techniques",
+  "naf2025": [
+   "71.20H"
+  ]
+ },
+ {
+  "id": "72.11Z",
+  "label": "Recherche-développement en biotechnologie",
+  "naf2025": [
+   "72.10G"
+  ]
+ },
+ {
+  "id": "72.19Z",
+  "label": "Recherche-développement en autres sciences physiques et naturelles",
+  "naf2025": [
+   "72.10H"
+  ]
+ },
+ {
+  "id": "72.20Z",
+  "label": "Recherche-développement en sciences humaines et sociales",
+  "naf2025": [
+   "72.20Y"
+  ]
+ },
+ {
+  "id": "73.11Z",
+  "label": "Activités des agences de publicité",
+  "naf2025": [
+   "73.11Y"
+  ]
+ },
+ {
+  "id": "73.12Z",
+  "label": "Régie publicitaire de médias",
+  "naf2025": [
+   "73.12Y"
+  ]
+ },
+ {
+  "id": "73.20Z",
+  "label": "Études de marché et sondages",
+  "naf2025": [
+   "73.20Y"
+  ]
+ },
+ {
+  "id": "74.10Z",
+  "label": "Activités spécialisées de design",
+  "naf2025": [
+   "71.11Y",
+   "74.11Y",
+   "74.12Y",
+   "74.13Y",
+   "74.14Y"
+  ]
+ },
+ {
+  "id": "74.20Z",
+  "label": "Activités photographiques",
+  "naf2025": [
+   "18.12Y",
+   "74.20Y"
+  ]
+ },
+ {
+  "id": "74.30Z",
+  "label": "Traduction et interprétation",
+  "naf2025": [
+   "74.30Y"
+  ]
+ },
+ {
+  "id": "74.90A",
+  "label": "Activité des économistes de la construction",
+  "naf2025": [
+   "71.12Y",
+   "74.99Y"
+  ]
+ },
+ {
+  "id": "74.90B",
+  "label": "Activités spécialisées, scientifiques et techniques diverses",
+  "naf2025": [
+   "74.91Y",
+   "74.99Y",
+   "80.09Y"
+  ]
+ },
+ {
+  "id": "75.00Z",
+  "label": "Activités vétérinaires",
+  "naf2025": [
+   "75.00Y"
+  ]
+ },
+ {
+  "id": "77.11A",
+  "label": "Location de courte durée de voitures et de véhicules automobiles légers",
+  "naf2025": [
+   "77.11Y"
+  ]
+ },
+ {
+  "id": "77.11B",
+  "label": "Location de longue durée de voitures et de véhicules automobiles légers",
+  "naf2025": [
+   "77.11Y"
+  ]
+ },
+ {
+  "id": "77.12Z",
+  "label": "Location et location-bail de camions",
+  "naf2025": [
+   "77.11Y",
+   "77.12Y"
+  ]
+ },
+ {
+  "id": "77.21Z",
+  "label": "Location et location-bail d'articles de loisirs et de sport",
+  "naf2025": [
+   "77.21Y"
+  ]
+ },
+ {
+  "id": "77.22Z",
+  "label": "Location de vidéocassettes et disques vidéo",
+  "naf2025": [
+   "77.22Y"
+  ]
+ },
+ {
+  "id": "77.29Z",
+  "label": "Location et location-bail d'autres biens personnels et domestiques",
+  "naf2025": [
+   "77.22Y"
+  ]
+ },
+ {
+  "id": "77.31Z",
+  "label": "Location et location-bail de machines et équipements agricoles",
+  "naf2025": [
+   "77.31Y"
+  ]
+ },
+ {
+  "id": "77.32Z",
+  "label": "Location et location-bail de machines et équipements pour la construction",
+  "naf2025": [
+   "77.32Y"
+  ]
+ },
+ {
+  "id": "77.33Z",
+  "label": "Location et location-bail de machines de bureau et de matériel informatique",
+  "naf2025": [
+   "77.33Y"
+  ]
+ },
+ {
+  "id": "77.34Z",
+  "label": "Location et location-bail de matériels de transport par eau",
+  "naf2025": [
+   "77.34Y"
+  ]
+ },
+ {
+  "id": "77.35Z",
+  "label": "Location et location-bail de matériels de transport aérien",
+  "naf2025": [
+   "77.35Y"
+  ]
+ },
+ {
+  "id": "77.39Z",
+  "label": "Location et location-bail d'autres machines, équipements et biens matériels n.c.a.",
+  "naf2025": [
+   "77.11Y",
+   "77.12Y",
+   "77.39Y"
+  ]
+ },
+ {
+  "id": "77.40Z",
+  "label": "Location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",
+  "naf2025": [
+   "64.99Y",
+   "66.12Y",
+   "77.40G",
+   "77.40H"
+  ]
+ },
+ {
+  "id": "78.10Z",
+  "label": "Activités des agences de placement de main-d'œuvre",
+  "naf2025": [
+   "78.10Y"
+  ]
+ },
+ {
+  "id": "78.20Z",
+  "label": "Activités des agences de travail temporaire",
+  "naf2025": [
+   "78.20G"
+  ]
+ },
+ {
+  "id": "78.30Z",
+  "label": "Autre mise à disposition de ressources humaines",
+  "naf2025": [
+   "78.20H"
+  ]
+ },
+ {
+  "id": "79.11Z",
+  "label": "Activités des agences de voyage",
+  "naf2025": [
+   "52.32Y",
+   "55.40Y",
+   "77.51Y",
+   "79.11Y"
+  ]
+ },
+ {
+  "id": "79.12Z",
+  "label": "Activités des voyagistes",
+  "naf2025": [
+   "79.12Y"
+  ]
+ },
+ {
+  "id": "79.90Z",
+  "label": "Autres services de réservation et activités connexes",
+  "naf2025": [
+   "52.32Y",
+   "55.40Y",
+   "56.40Y",
+   "77.51Y",
+   "79.90Y",
+   "82.40Y"
+  ]
+ },
+ {
+  "id": "80.10Z",
+  "label": "Activités de sécurité privée",
+  "naf2025": [
+   "80.01Y"
+  ]
+ },
+ {
+  "id": "80.20Z",
+  "label": "Activités liées aux systèmes de sécurité",
+  "naf2025": [
+   "80.09Y"
+  ]
+ },
+ {
+  "id": "80.30Z",
+  "label": "Activités d'enquête",
+  "naf2025": [
+   "80.01Y"
+  ]
+ },
+ {
+  "id": "81.10Z",
+  "label": "Activités combinées de soutien lié aux bâtiments",
+  "naf2025": [
+   "81.10Y"
+  ]
+ },
+ {
+  "id": "81.21Z",
+  "label": "Nettoyage courant des bâtiments",
+  "naf2025": [
+   "81.10Y",
+   "81.21Y",
+   "96.91Y"
+  ]
+ },
+ {
+  "id": "81.22Z",
+  "label": "Autres activités de nettoyage des bâtiments et nettoyage industriel",
+  "naf2025": [
+   "81.22Y"
+  ]
+ },
+ {
+  "id": "81.29A",
+  "label": "Désinfection, désinsectisation, dératisation",
+  "naf2025": [
+   "81.23G"
+  ]
+ },
+ {
+  "id": "81.29B",
+  "label": "Autres activités de nettoyage n.c.a.",
+  "naf2025": [
+   "81.23H"
+  ]
+ },
+ {
+  "id": "81.30Z",
+  "label": "Services d'aménagement paysager",
+  "naf2025": [
+   "81.30Y"
+  ]
+ },
+ {
+  "id": "82.11Z",
+  "label": "Services administratifs combinés de bureau",
+  "naf2025": [
+   "82.10Y"
+  ]
+ },
+ {
+  "id": "82.19Z",
+  "label": "Photocopie, préparation de documents et autres activités spécialisées de soutien de bureau",
+  "naf2025": [
+   "18.12Y",
+   "82.10Y"
+  ]
+ },
+ {
+  "id": "82.20Z",
+  "label": "Activités de centres d'appels",
+  "naf2025": [
+   "82.20Y"
+  ]
+ },
+ {
+  "id": "82.30Z",
+  "label": "Organisation de foires, salons professionnels et congrès",
+  "naf2025": [
+   "82.30Y",
+   "93.29Y"
+  ]
+ },
+ {
+  "id": "82.91Z",
+  "label": "Activités des agences de recouvrement de factures et des sociétés d'information financière sur la clientèle",
+  "naf2025": [
+   "82.91Y"
+  ]
+ },
+ {
+  "id": "82.92Z",
+  "label": "Activités de conditionnement",
+  "naf2025": [
+   "82.92Y"
+  ]
+ },
+ {
+  "id": "82.99Z",
+  "label": "Autres activités de soutien aux entreprises n.c.a.",
+  "naf2025": [
+   "43.60Y",
+   "46.11Y",
+   "46.12Y",
+   "46.13Y",
+   "46.14Y",
+   "46.15Y",
+   "46.16Y",
+   "46.17G",
+   "46.17H",
+   "46.18Y",
+   "46.19G",
+   "46.19H",
+   "47.91Y",
+   "47.92G",
+   "47.92H",
+   "47.92J",
+   "53.30Y",
+   "61.20Y",
+   "77.51Y",
+   "77.52Y",
+   "82.40Y",
+   "82.91Y",
+   "82.99Y",
+   "85.61Y",
+   "86.97Y",
+   "87.91Y",
+   "95.40Y",
+   "96.40Y"
+  ]
+ },
+ {
+  "id": "84.11Z",
+  "label": "Administration publique générale",
+  "naf2025": [
+   "84.11Y"
+  ]
+ },
+ {
+  "id": "84.12Z",
+  "label": "Administration publique (tutelle) de la santé, de la formation, de la culture et des services sociaux, autre que sécurité sociale",
+  "naf2025": [
+   "84.12Y"
+  ]
+ },
+ {
+  "id": "84.13Z",
+  "label": "Administration publique (tutelle) des activités économiques",
+  "naf2025": [
+   "84.13Y"
+  ]
+ },
+ {
+  "id": "84.21Z",
+  "label": "Affaires étrangères",
+  "naf2025": [
+   "84.21Y"
+  ]
+ },
+ {
+  "id": "84.22Z",
+  "label": "Défense",
+  "naf2025": [
+   "84.22Y"
+  ]
+ },
+ {
+  "id": "84.23Z",
+  "label": "Justice",
+  "naf2025": [
+   "84.23Y"
+  ]
+ },
+ {
+  "id": "84.24Z",
+  "label": "Activités d’ordre public et de sécurité",
+  "naf2025": [
+   "84.24Y"
+  ]
+ },
+ {
+  "id": "84.25Z",
+  "label": "Services du feu et de secours",
+  "naf2025": [
+   "84.25Y"
+  ]
+ },
+ {
+  "id": "84.30A",
+  "label": "Activités générales de sécurité sociale",
+  "naf2025": [
+   "84.30G"
+  ]
+ },
+ {
+  "id": "84.30B",
+  "label": "Gestion des retraites complémentaires",
+  "naf2025": [
+   "84.30H"
+  ]
+ },
+ {
+  "id": "84.30C",
+  "label": "Distribution sociale de revenus",
+  "naf2025": [
+   "84.30J"
+  ]
+ },
+ {
+  "id": "85.10Z",
+  "label": "Enseignement pré-primaire",
+  "naf2025": [
+   "85.10Y"
+  ]
+ },
+ {
+  "id": "85.20Z",
+  "label": "Enseignement primaire",
+  "naf2025": [
+   "85.20Y"
+  ]
+ },
+ {
+  "id": "85.31Z",
+  "label": "Enseignement secondaire général",
+  "naf2025": [
+   "85.31Y"
+  ]
+ },
+ {
+  "id": "85.32Z",
+  "label": "Enseignement secondaire technique ou professionnel",
+  "naf2025": [
+   "85.32Y"
+  ]
+ },
+ {
+  "id": "85.41Z",
+  "label": "Enseignement post-secondaire non supérieur",
+  "naf2025": [
+   "85.33Y"
+  ]
+ },
+ {
+  "id": "85.42Z",
+  "label": "Enseignement supérieur",
+  "naf2025": [
+   "85.40Y"
+  ]
+ },
+ {
+  "id": "85.51Z",
+  "label": "Enseignement de disciplines sportives et d'activités de loisirs",
+  "naf2025": [
+   "85.51Y",
+   "93.13Y"
+  ]
+ },
+ {
+  "id": "85.52Z",
+  "label": "Enseignement culturel",
+  "naf2025": [
+   "85.52Y"
+  ]
+ },
+ {
+  "id": "85.53Z",
+  "label": "Enseignement de la conduite",
+  "naf2025": [
+   "85.53Y"
+  ]
+ },
+ {
+  "id": "85.59A",
+  "label": "Formation continue d'adultes",
+  "naf2025": [
+   "85.59G"
+  ]
+ },
+ {
+  "id": "85.59B",
+  "label": "Autres enseignements",
+  "naf2025": [
+   "85.59H"
+  ]
+ },
+ {
+  "id": "85.60Z",
+  "label": "Activités de soutien à l'enseignement",
+  "naf2025": [
+   "85.69Y"
+  ]
+ },
+ {
+  "id": "86.10Z",
+  "label": "Activités hospitalières",
+  "naf2025": [
+   "86.10Y"
+  ]
+ },
+ {
+  "id": "86.21Z",
+  "label": "Activité des médecins généralistes",
+  "naf2025": [
+   "86.21Y"
+  ]
+ },
+ {
+  "id": "86.22A",
+  "label": "Activités de radiodiagnostic et de radiothérapie",
+  "naf2025": [
+   "86.22Y"
+  ]
+ },
+ {
+  "id": "86.22B",
+  "label": "Activités chirurgicales",
+  "naf2025": [
+   "86.22Y"
+  ]
+ },
+ {
+  "id": "86.22C",
+  "label": "Autres activités des médecins spécialistes",
+  "naf2025": [
+   "86.22Y"
+  ]
+ },
+ {
+  "id": "86.23Z",
+  "label": "Pratique dentaire",
+  "naf2025": [
+   "86.23Y"
+  ]
+ },
+ {
+  "id": "86.90A",
+  "label": "Ambulances",
+  "naf2025": [
+   "86.92Y"
+  ]
+ },
+ {
+  "id": "86.90B",
+  "label": "Laboratoires d'analyses médicales",
+  "naf2025": [
+   "86.91Y"
+  ]
+ },
+ {
+  "id": "86.90C",
+  "label": "Centres de collecte et banques d'organes",
+  "naf2025": [
+   "86.99Y"
+  ]
+ },
+ {
+  "id": "86.90D",
+  "label": "Activités des infirmiers et des sages-femmes",
+  "naf2025": [
+   "86.94G",
+   "86.94H"
+  ]
+ },
+ {
+  "id": "86.90E",
+  "label": "Activités des professionnels de la rééducation, de l’appareillage et des pédicures-podologues",
+  "naf2025": [
+   "86.95Y",
+   "86.96Y",
+   "86.99Y"
+  ]
+ },
+ {
+  "id": "86.90F",
+  "label": "Activités de santé humaine non classées ailleurs",
+  "naf2025": [
+   "86.93Y",
+   "86.96Y",
+   "86.99Y"
+  ]
+ },
+ {
+  "id": "87.10A",
+  "label": "Hébergement médicalisé pour personnes âgées",
+  "naf2025": [
+   "87.10G"
+  ]
+ },
+ {
+  "id": "87.10B",
+  "label": "Hébergement médicalisé pour enfants handicapés",
+  "naf2025": [
+   "87.10H"
+  ]
+ },
+ {
+  "id": "87.10C",
+  "label": "Hébergement médicalisé pour adultes handicapés et autre hébergement médicalisé",
+  "naf2025": [
+   "87.10J"
+  ]
+ },
+ {
+  "id": "87.20A",
+  "label": "Hébergement social pour handicapés mentaux et malades mentaux",
+  "naf2025": [
+   "87.20G"
+  ]
+ },
+ {
+  "id": "87.20B",
+  "label": "Hébergement social pour toxicomanes",
+  "naf2025": [
+   "87.20H"
+  ]
+ },
+ {
+  "id": "87.30A",
+  "label": "Hébergement social pour personnes âgées",
+  "naf2025": [
+   "87.30G"
+  ]
+ },
+ {
+  "id": "87.30B",
+  "label": "Hébergement social pour handicapés physiques",
+  "naf2025": [
+   "87.30H"
+  ]
+ },
+ {
+  "id": "87.90A",
+  "label": "Hébergement social pour enfants en difficultés",
+  "naf2025": [
+   "87.99G"
+  ]
+ },
+ {
+  "id": "87.90B",
+  "label": "Hébergement social pour adultes et familles en difficultés et autre hébergement social",
+  "naf2025": [
+   "87.99H"
+  ]
+ },
+ {
+  "id": "88.10A",
+  "label": "Aide à domicile",
+  "naf2025": [
+   "88.10G"
+  ]
+ },
+ {
+  "id": "88.10B",
+  "label": "Accueil ou accompagnement sans hébergement d’adultes handicapés ou de personnes âgées",
+  "naf2025": [
+   "88.10H"
+  ]
+ },
+ {
+  "id": "88.10C",
+  "label": "Aide par le travail",
+  "naf2025": [
+   "88.10J"
+  ]
+ },
+ {
+  "id": "88.91A",
+  "label": "Accueil de jeunes enfants",
+  "naf2025": [
+   "85.10Y",
+   "88.91G",
+   "88.91H"
+  ]
+ },
+ {
+  "id": "88.91B",
+  "label": "Accueil ou accompagnement sans hébergement d’enfants handicapés",
+  "naf2025": [
+   "88.91J"
+  ]
+ },
+ {
+  "id": "88.99A",
+  "label": "Autre accueil ou accompagnement sans hébergement d’enfants et d’adolescents",
+  "naf2025": [
+   "88.99G"
+  ]
+ },
+ {
+  "id": "88.99B",
+  "label": "Action sociale sans hébergement n.c.a.",
+  "naf2025": [
+   "88.99H"
+  ]
+ },
+ {
+  "id": "90.01Z",
+  "label": "Arts du spectacle vivant",
+  "naf2025": [
+   "90.20Y",
+   "90.39G"
+  ]
+ },
+ {
+  "id": "90.02Z",
+  "label": "Activités de soutien au spectacle vivant",
+  "naf2025": [
+   "90.39G",
+   "90.39H"
+  ]
+ },
+ {
+  "id": "90.03A",
+  "label": "Création artistique relevant des arts plastiques",
+  "naf2025": [
+   "90.12Y",
+   "91.30Y"
+  ]
+ },
+ {
+  "id": "90.03B",
+  "label": "Autre création artistique",
+  "naf2025": [
+   "90.11Y",
+   "90.13Y"
+  ]
+ },
+ {
+  "id": "90.04Z",
+  "label": "Gestion de salles de spectacles",
+  "naf2025": [
+   "90.31G",
+   "90.31H"
+  ]
+ },
+ {
+  "id": "91.01Z",
+  "label": "Gestion des bibliothèques et des archives",
+  "naf2025": [
+   "91.11Y",
+   "91.12Y"
+  ]
+ },
+ {
+  "id": "91.02Z",
+  "label": "Gestion des musées",
+  "naf2025": [
+   "91.21Y"
+  ]
+ },
+ {
+  "id": "91.03Z",
+  "label": "Gestion des sites et monuments historiques et des attractions touristiques similaires",
+  "naf2025": [
+   "91.22Y"
+  ]
+ },
+ {
+  "id": "91.04Z",
+  "label": "Gestion des jardins botaniques et zoologiques et des réserves naturelles",
+  "naf2025": [
+   "91.41Y",
+   "91.42Y"
+  ]
+ },
+ {
+  "id": "92.00Z",
+  "label": "Organisation de jeux de hasard et d'argent",
+  "naf2025": [
+   "92.00Y"
+  ]
+ },
+ {
+  "id": "93.11Z",
+  "label": "Gestion d'installations sportives",
+  "naf2025": [
+   "93.11Y",
+   "93.12Y",
+   "93.29Y"
+  ]
+ },
+ {
+  "id": "93.12Z",
+  "label": "Activités de clubs de sports",
+  "naf2025": [
+   "93.12Y"
+  ]
+ },
+ {
+  "id": "93.13Z",
+  "label": "Activités des centres de culture physique",
+  "naf2025": [
+   "93.13Y"
+  ]
+ },
+ {
+  "id": "93.19Z",
+  "label": "Autres activités liées au sport",
+  "naf2025": [
+   "93.19Y",
+   "93.29Y"
+  ]
+ },
+ {
+  "id": "93.21Z",
+  "label": "Activités des parcs d'attractions et parcs à thèmes",
+  "naf2025": [
+   "93.21Y",
+   "93.29Y"
+  ]
+ },
+ {
+  "id": "93.29Z",
+  "label": "Autres activités récréatives et de loisirs",
+  "naf2025": [
+   "93.11Y",
+   "93.12Y",
+   "93.19Y",
+   "93.29Y",
+   "96.99H"
+  ]
+ },
+ {
+  "id": "94.11Z",
+  "label": "Activités des organisations patronales et consulaires",
+  "naf2025": [
+   "94.11Y"
+  ]
+ },
+ {
+  "id": "94.12Z",
+  "label": "Activités des organisations professionnelles",
+  "naf2025": [
+   "94.12Y"
+  ]
+ },
+ {
+  "id": "94.20Z",
+  "label": "Activités des syndicats de salariés",
+  "naf2025": [
+   "94.20Y"
+  ]
+ },
+ {
+  "id": "94.91Z",
+  "label": "Activités des organisations religieuses",
+  "naf2025": [
+   "94.91Y"
+  ]
+ },
+ {
+  "id": "94.92Z",
+  "label": "Activités des organisations politiques",
+  "naf2025": [
+   "94.92Y"
+  ]
+ },
+ {
+  "id": "94.99Z",
+  "label": "Autres organisations fonctionnant par adhésion volontaire",
+  "naf2025": [
+   "94.99Y"
+  ]
+ },
+ {
+  "id": "95.11Z",
+  "label": "Réparation d'ordinateurs et d'équipements périphériques",
+  "naf2025": [
+   "95.10Y"
+  ]
+ },
+ {
+  "id": "95.12Z",
+  "label": "Réparation d'équipements de communication",
+  "naf2025": [
+   "95.10Y"
+  ]
+ },
+ {
+  "id": "95.21Z",
+  "label": "Réparation de produits électroniques grand public",
+  "naf2025": [
+   "95.21Y"
+  ]
+ },
+ {
+  "id": "95.22Z",
+  "label": "Réparation d'appareils électroménagers et d'équipements pour la maison et le jardin",
+  "naf2025": [
+   "95.22Y"
+  ]
+ },
+ {
+  "id": "95.23Z",
+  "label": "Réparation de chaussures et d'articles en cuir",
+  "naf2025": [
+   "95.23Y"
+  ]
+ },
+ {
+  "id": "95.24Z",
+  "label": "Réparation de meubles et d'équipements du foyer",
+  "naf2025": [
+   "95.24Y"
+  ]
+ },
+ {
+  "id": "95.25Z",
+  "label": "Réparation d'articles d'horlogerie et de bijouterie",
+  "naf2025": [
+   "95.25Y"
+  ]
+ },
+ {
+  "id": "95.29Z",
+  "label": "Réparation d'autres biens personnels et domestiques",
+  "naf2025": [
+   "95.29G",
+   "95.29H"
+  ]
+ },
+ {
+  "id": "96.01A",
+  "label": "Blanchisserie-teinturerie de gros",
+  "naf2025": [
+   "53.20H",
+   "96.10G"
+  ]
+ },
+ {
+  "id": "96.01B",
+  "label": "Blanchisserie-teinturerie de détail",
+  "naf2025": [
+   "53.20H",
+   "96.10H",
+   "96.91Y"
+  ]
+ },
+ {
+  "id": "96.02A",
+  "label": "Coiffure",
+  "naf2025": [
+   "96.21G",
+   "96.21H"
+  ]
+ },
+ {
+  "id": "96.02B",
+  "label": "Soins de beauté",
+  "naf2025": [
+   "96.22Y"
+  ]
+ },
+ {
+  "id": "96.03Z",
+  "label": "Services funéraires",
+  "naf2025": [
+   "96.30Y"
+  ]
+ },
+ {
+  "id": "96.04Z",
+  "label": "Entretien corporel",
+  "naf2025": [
+   "96.23Y"
+  ]
+ },
+ {
+  "id": "96.09Z",
+  "label": "Autres services personnels n.c.a.",
+  "naf2025": [
+   "86.93Y",
+   "86.96Y",
+   "96.99G",
+   "96.99H"
+  ]
+ },
+ {
+  "id": "97.00Z",
+  "label": "Activités des ménages en tant qu'employeurs de personnel domestique",
+  "naf2025": [
+   "97.00Y"
+  ]
+ },
+ {
+  "id": "98.10Z",
+  "label": "Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre",
+  "naf2025": [
+   "98.10Y"
+  ]
+ },
+ {
+  "id": "98.20Z",
+  "label": "Activités indifférenciées des ménages en tant que producteurs de services pour usage propre",
+  "naf2025": [
+   "98.20Y"
+  ]
+ },
+ {
+  "id": "99.00Z",
+  "label": "Activités des organisations et organismes extraterritoriaux",
+  "naf2025": [
+   "99.00Y"
+  ]
+ }
+]

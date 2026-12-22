@@ -1,0 +1,43 @@
+# NAF 2025 : les codes, les noms et la correspondance avec la NAF rév. 2
+
+Entre le 5 et le 6 janvier 2027, l'Insee remplace les codes NAF (APE) des entreprises actives par ceux de la NAF 2025, **dans les mêmes champs Sirene**. Aucun des 732 anciens codes n'existe dans la nouvelle liste. `62.01Z` devient `62.10Y`, et `56.10C` se divise en deux.
+
+Ce dépôt contient les tables officielles de l'Insee dans des formats faciles à utiliser.
+
+| Fichier | Contenu |
+| --- | --- |
+| [`naf-2025.json`](naf-2025.json) | Les 746 nouveaux codes : `id`, `label`, et les anciens codes liés |
+| [`naf-rev2.json`](naf-rev2.json) | Les 732 anciens codes : `id`, `label`, et les nouveaux codes liés |
+| [`correspondance.csv`](correspondance.csv) | Les 1 243 liens, avec le texte de l'Insee qui dit quelle partie de l'ancien code va où |
+
+```js
+const naf = require("./naf-rev2.json");
+naf.find((c) => c.id === "56.10C").naf2025; // ["56.11J", "56.12Y"]
+```
+
+## À savoir avant de convertir
+
+- **516 anciens codes** ont un seul nouveau code. La table suffit.
+- **216 anciens codes se divisent.** Ne choisissez pas au hasard : l'Insee donne le nouveau code de chaque entreprise. Les fichiers stock Sirene du 1er janvier 2027 sont les derniers à contenir les deux codes. Gardez-en une copie.
+- **La dernière lettre suffit pour reconnaître la liste.** De A à F, ou Z : NAF rév. 2. De G à L, ou Y : NAF 2025.
+- Les périodes passées et les entreprises en sommeil gardent leur ancien code. Les deux listes vont donc cohabiter.
+- Les champs provisoires `activitePrincipaleNAF25UniteLegale`, `activitePrincipaleNAF25Etablissement` et `activite_principale_naf25` disparaissent.
+
+Trouver ce qui dépend des anciens codes dans un dépôt Git :
+
+```sh
+git grep -nIiE 'activite_?principale|code_?(naf|ape)|(naf|ape)_?code'
+git grep -nIwE '[0-9]{2}\.?[0-9]{2}[A-FZ]'
+```
+
+Une page explique ce qui casse, avec une recherche par code : [ackly.app/naf-2025](https://ackly.app/naf-2025/). Je fais aussi la réparation dans une base de code existante, à prix fixe.
+
+## In English
+
+France replaces its business activity codes (NAF Rev. 2, also called APE) with NAF 2025 inside the same Sirene fields on 5 to 6 January 2027. None of the 732 old codes exists in the new list of 746, so filters, labels and joins on old codes stop matching without an error. This repo has both lists and the official mapping as JSON and CSV.
+
+## Source et licence
+
+Données : **Source : Insee**, [tables de correspondance NAF rév. 2 et NAF 2025](https://www.insee.fr/fr/information/8617910), fichier téléchargé le 22 décembre 2026, sous Licence Ouverte 2.0 (Etalab). Mise en forme par `build.py`, contrôlée par `test.py`. Projet indépendant, sans lien avec l'Insee.
+
+Code : MIT.
