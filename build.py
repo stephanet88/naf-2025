@@ -45,6 +45,8 @@ def main():
     for a, a_label, _, b, b_label, _ in table:
         old.setdefault(a, {"id": a, "label": a_label, "naf2025": []})["naf2025"].append(b)
         new.setdefault(b, {"id": b, "label": b_label, "nafRev2": []})["nafRev2"].append(a)
+    # In INSEE's full list (Structure NAF 2025 Maj 2026-10.xlsx) but no old code leads to it, so the table omits it.
+    new.setdefault("46.89Y", {"id": "46.89Y", "label": "Autre commerce de gros spécialisé n.c.a.", "nafRev2": []})
     dump("naf-rev2.json", [old[k] for k in sorted(old)])
     dump("naf-2025.json", [new[k] for k in sorted(new)])
     with open("correspondance.csv", "w", newline="") as f:
