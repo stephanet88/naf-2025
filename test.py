@@ -15,4 +15,13 @@ assert all(o in new[n]["nafRev2"] for o, x in old.items() for n in x["naf2025"])
 assert {(r["naf_rev2"], r["naf_2025"]) for r in lines} == {(o, n) for o, x in old.items() for n in x["naf2025"]}
 assert sum(len(x["naf2025"]) == 1 for x in old.values()) == 516
 assert old["62.01Z"]["naf2025"] == ["62.10Y"] and old["56.10C"]["naf2025"] == ["56.11J", "56.12Y"]
+freq = list(csv.DictReader(open("frequences.csv")))
+seen = {}
+for r in freq:
+    assert r["naf_2025"] in new and int(r["entreprises"]) >= 10, r
+    assert (r["naf_2025"] in old[r["naf_rev2"]]["naf2025"]) == (r["dans_la_table_insee"] == "oui"), r
+    seen[r["naf_rev2"]] = seen.get(r["naf_rev2"], 0) + int(r["entreprises"])
+    assert seen[r["naf_rev2"]] <= int(r["total_ancien_code"]), r
+top = next(r for r in freq if r["naf_rev2"] == "81.10Z")
+assert (top["naf_2025"], top["entreprises"], top["total_ancien_code"]) == ("94.99Y", "158651", "161513")
 print("ok")
