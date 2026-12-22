@@ -2,7 +2,8 @@
 """Count the NAF 2025 code INSEE really gave to each active company, per old code.
 
 pip install duckdb, then: python3 frequences.py [StockUniteLegale parquet file or URL]
-Reads four columns of the 700 MB Sirene stock file remotely, about 15 seconds. The files of 1 December 2026
+Also writes recentes.csv: companies created since September 2025, where codes outside INSEE's table are ten times more common.
+Reads five columns of the 700 MB Sirene stock file remotely, about 15 seconds. The files of 1 December 2026
 and 1 January 2027 are the last ones with both codes.
 """
 import csv
@@ -12,6 +13,7 @@ import sys
 STOCK = ("https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
          "20261201-075253/stock-stockunitelegale-parquet.parquet")
 FLOOR = 10  # rarer pairs are counted in the total but not listed
+SINCE, UNTIL = "2025-09-01", "2026-12-01"  # the share outside the table jumps from 2 % to 13 % between June and September 2025
 
 
 def main(stock=STOCK):
@@ -33,6 +35,21 @@ def main(stock=STOCK):
         for old, to, n in counts:
             if n >= FLOOR:
                 out.writerow([old, to, n, totals[old], f"{100 * n / totals[old]:.1f}", "oui" if to in table[old] else "non"])
+    recent = db.execute("""select activitePrincipaleUniteLegale, activitePrincipaleNAF25UniteLegale, dateCreationUniteLegale >= ?::date, count(*) from read_parquet(?)
+        where etatAdministratifUniteLegale = 'A' and nomenclatureActivitePrincipaleUniteLegale = 'NAFRev2' and activitePrincipaleNAF25UniteLegale is not null
+          and dateCreationUniteLegale <= ?::date group by 1, 2, 3""", [SINCE, stock, UNTIL]).fetchall()
+    ages = {}  # old code -> [created before, of which outside, created since, of which outside]
+    for old, to, young, n in recent:
+        if old in table and to in new:
+            row = ages.setdefault(old, [0, 0, 0, 0])
+            row[2 * young] += n
+            row[2 * young + 1] += n * (to not in table[old])
+    with open("recentes.csv", "w", newline="") as f:
+        out = csv.writer(f, lineterminator="\n")
+        out.writerow(["naf_rev2", "creees_avant", "hors_table_avant", "creees_depuis_sept_2025", "hors_table_depuis_sept_2025"])
+        out.writerows([old, *ages[old]] for old in sorted(ages))
+    b, bo, y, yo = (sum(r[i] for old, r in ages.items() if old != "81.10Z") for i in range(4))
+    print(f"without 81.10Z: before {bo}/{b} ({100 * bo / b:.1f} %), since September 2025 {yo}/{y} ({100 * yo / y:.1f} %)")
     off = sum(n for old, to, n in counts if to not in table[old])
     one = [x for x in counts if len(table[x[0]]) == 1]
     off_one = sum(n for old, to, n in one if to not in table[old])

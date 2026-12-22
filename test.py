@@ -25,6 +25,10 @@ for r in freq:
     assert seen[r["naf_rev2"]] <= int(r["total_ancien_code"]), r
 top = next(r for r in freq if r["naf_rev2"] == "81.10Z")
 assert (top["naf_2025"], top["entreprises"], top["total_ancien_code"]) == ("94.99Y", "158651", "161513")
+young = {r["naf_rev2"]: [int(v) for k, v in r.items() if k != "naf_rev2"] for r in csv.DictReader(open("recentes.csv"))}
+assert set(young) <= set(old) and all(b >= bo and y >= yo for b, bo, y, yo in young.values())
+# INSEE refreshed the 1 December file on 22 December: a handful of companies more than in frequences.csv
+assert all(sum(young[r["naf_rev2"]][::2]) <= int(r["total_ancien_code"]) + 10 for r in freq)
 levels = list(csv.DictReader(open("niveaux.csv")))
 assert [r["NIV5"] for r in levels] == sorted(new) and all(all(r.values()) for r in levels)
 assert len({r["NIV1"] for r in levels}) == 22 and len({r["NIV4"] for r in levels}) == 651

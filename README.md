@@ -10,6 +10,7 @@ Ce dépôt contient les tables officielles de l'Insee dans des formats faciles �
 | [`niveaux.csv`](niveaux.csv) | Les cinq niveaux de chaque nouveau code, avec leurs noms : sous-classe, classe, groupe, division, section |
 | [`naf-rev2.json`](naf-rev2.json) | Les 732 anciens codes : `id`, `label`, et les nouveaux codes liés |
 | [`frequences.csv`](frequences.csv) | Le nouveau code que l'Insee a **vraiment** donné aux entreprises actives, compté pour chaque ancien code |
+| [`recentes.csv`](recentes.csv) | Combien d'entreprises ont reçu un code que la table ne prévoit pas, selon qu'elles sont nées avant ou depuis septembre 2025 |
 | [`correspondance.csv`](correspondance.csv) | Les 1 243 liens, avec le texte de l'Insee qui dit quelle partie de l'ancien code va où |
 
 ```js
@@ -20,6 +21,7 @@ naf.find((c) => c.id === "56.10C").naf2025; // ["56.11J", "56.12Y"]
 ## À savoir avant de convertir
 
 - **La table officielle ne suffit pas.** Sur 15 328 928 entreprises actives qui ont les deux codes au 1er décembre 2026, 408 051 (2,7 %) ont reçu un code que la table ne prévoit pas. Même pour les 516 anciens codes qui n'ont qu'une destination, c'est 2,8 %. Les copropriétés (`81.10Z`) font l'essentiel de l'écart : la table dit `81.10Y`, mais 158 651 sur 161 513 passent en `94.99Y`. Sans elles, il reste 1,6 % d'écart. [Étude Locale](https://www.data.gouv.fr/datasets/nouveaux-codes-ape-2027-etablissements-par-ancien-et-nouveau-code-naf-rev-2-et-naf-2025) a fait le même calcul par établissement début décembre et trouve 2,6 %.
+- **Les entreprises récentes sont les plus touchées.** Sans les copropriétés, 0,8 % des entreprises nées avant septembre 2025 ont un code que la table ne prévoit pas. Pour celles nées depuis, c'est 8,9 %, et 27,9 % pour les restaurants en `56.10A`. Le détail est dans [`recentes.csv`](recentes.csv).
 - **216 anciens codes se divisent.** Ne choisissez pas au hasard : l'Insee donne le nouveau code de chaque entreprise. [`frequences.csv`](frequences.csv) montre lequel est le plus fréquent. Les fichiers stock Sirene du 1er janvier 2027 sont les derniers à contenir les deux codes. Gardez-en une copie.
 - **La dernière lettre suffit pour reconnaître la liste.** A à F ou Z : NAF rév. 2. G, H, J, K, L ou Y : NAF 2025 ([Insee](https://www.insee.fr/fr/information/9002028)).
 - Les périodes passées et les entreprises en sommeil gardent leur ancien code. Les deux listes vont donc cohabiter.
