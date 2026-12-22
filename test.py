@@ -25,4 +25,8 @@ for r in freq:
     assert seen[r["naf_rev2"]] <= int(r["total_ancien_code"]), r
 top = next(r for r in freq if r["naf_rev2"] == "81.10Z")
 assert (top["naf_2025"], top["entreprises"], top["total_ancien_code"]) == ("94.99Y", "158651", "161513")
+levels = list(csv.DictReader(open("niveaux.csv")))
+assert [r["NIV5"] for r in levels] == sorted(new) and all(all(r.values()) for r in levels)
+assert len({r["NIV1"] for r in levels}) == 22 and len({r["NIV4"] for r in levels}) == 651
+assert all(r["NIV5"][:5] == r["NIV4"] and r["NIV4"][:4] == r["NIV3"] and r["NIV3"][:2] == r["NIV2"] for r in levels)
 print("ok")

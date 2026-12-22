@@ -7,6 +7,7 @@ Ce dépôt contient les tables officielles de l'Insee dans des formats faciles �
 | Fichier | Contenu |
 | --- | --- |
 | [`naf-2025.json`](naf-2025.json) | Les 747 nouveaux codes : `id`, `label`, et les anciens codes liés (aucun pour `46.89Y`, absent de la table de correspondance) |
+| [`niveaux.csv`](niveaux.csv) | Les cinq niveaux de chaque nouveau code, avec leurs noms : sous-classe, classe, groupe, division, section |
 | [`naf-rev2.json`](naf-rev2.json) | Les 732 anciens codes : `id`, `label`, et les nouveaux codes liés |
 | [`frequences.csv`](frequences.csv) | Le nouveau code que l'Insee a **vraiment** donné aux entreprises actives, compté pour chaque ancien code |
 | [`correspondance.csv`](correspondance.csv) | Les 1 243 liens, avec le texte de l'Insee qui dit quelle partie de l'ancien code va où |
