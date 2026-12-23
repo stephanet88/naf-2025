@@ -34,7 +34,7 @@ git grep -nIiE 'activite_?principale|code_?(naf|ape)|(naf|ape)_?code'
 git grep -nIwE '[0-9]{2}\.?[0-9]{2}[A-FZ]'
 ```
 
-Une page explique ce qui casse, avec une recherche par code : [ackly.app/naf-2025](https://ackly.app/naf-2025/). Je fais aussi la réparation dans une base de code existante, à prix fixe.
+Une page explique ce qui casse, avec une recherche par code : [ackly.app/naf-2025](https://ackly.app/naf-2025/). Je fais aussi la réparation dans une base de code existante, à prix fixe. Écrivez à hello@ackly.app.
 
 ## In English
 
