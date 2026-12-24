@@ -20,6 +20,9 @@ def main(stock=STOCK):
     import duckdb
     db = duckdb.connect()
     db.execute("install httpfs; load httpfs; set memory_limit = '2GB'")
+    cols = [r[0] for r in db.execute("describe select * from read_parquet(?)", [stock]).fetchall()]
+    if "activitePrincipaleNAF25UniteLegale" not in cols:
+        sys.exit("Ce fichier n'a plus que les codes NAF 2025 : il faut un fichier du 1er janvier 2027 ou d'avant.")
     counts = db.execute("""select activitePrincipaleUniteLegale, activitePrincipaleNAF25UniteLegale, count(*) from read_parquet(?)
         where etatAdministratifUniteLegale = 'A' and nomenclatureActivitePrincipaleUniteLegale = 'NAFRev2'
           and activitePrincipaleNAF25UniteLegale is not null group by 1, 2 order by 1, 3 desc, 2""", [stock]).fetchall()

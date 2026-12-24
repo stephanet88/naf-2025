@@ -1,6 +1,6 @@
 # NAF 2025 : les codes, les noms et la correspondance avec la NAF rév. 2
 
-Entre le 5 et le 6 janvier 2027, l'Insee remplace les codes NAF (APE) des entreprises actives par ceux de la NAF 2025, **dans les mêmes champs Sirene**. Aucun des 732 anciens codes n'existe dans la nouvelle liste. `62.01Z` devient `62.10Y`, et `56.10C` se divise en deux.
+Le 5 janvier 2027, l'Insee remplace les codes NAF (APE) des entreprises actives par ceux de la NAF 2025, **dans les mêmes champs Sirene**. Aucun des 732 anciens codes n'existe dans la nouvelle liste. `62.01Z` devient `62.10Y`, et `56.10C` se divise en deux.
 
 Ce dépôt contient les tables officielles de l'Insee dans des formats faciles à utiliser.
 
@@ -38,7 +38,7 @@ Une page explique ce qui casse, avec une recherche par code : [ackly.app/naf-202
 
 ## In English
 
-France replaces its business activity codes (NAF Rev. 2, also called APE) with NAF 2025 inside the same Sirene fields on 5 to 6 January 2027. None of the 732 old codes exists in the new list of 747, so filters, labels and joins on old codes stop matching without an error. This repo has both lists and the official mapping as JSON and CSV. It also counts the code INSEE really gave to 15.3 million active companies: 408,051 of them (2.7%) got one that the official mapping does not list, mostly condominium associations (`81.10Z`, 98% move to `94.99Y`, not `81.10Y`).
+France replaces its business activity codes (NAF Rev. 2, also called APE) with NAF 2025 inside the same Sirene fields on 5 January 2027. None of the 732 old codes exists in the new list of 747, so filters, labels and joins on old codes stop matching without an error. This repo has both lists and the official mapping as JSON and CSV. It also counts the code INSEE really gave to 15.3 million active companies: 408,051 of them (2.7%) got one that the official mapping does not list, mostly condominium associations (`81.10Z`, 98% move to `94.99Y`, not `81.10Y`).
 
 ## Source et licence
 
